@@ -1,0 +1,42 @@
+name: Update Comiket Catalog
+
+on:
+  schedule:
+    # Every 6 hours (UTC)
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+    inputs:
+      event:
+        description: 'BOOTH Event Slug (e.g. c109, c110)'
+        required: false
+        default: 'c109'
+
+permissions:
+  contents: write
+
+jobs:
+  update-booth:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Fetch latest BOOTH listings
+        run: node scripts/update-booth.mjs --event=${{ github.event.inputs.event || 'c109' }}
+
+      - name: Commit & Push if data changed
+        run: |
+          if [ -n "$(git status --porcelain data/)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/exhibitors.json data/exhibitors.js
+            git commit -m "chore(data): auto-update ${{ github.event.inputs.event || 'c109' }} catalog"
+            git push
+          else
+            echo "No new catalog changes."
+          fi

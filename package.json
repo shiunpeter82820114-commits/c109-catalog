@@ -1,0 +1,9 @@
+{
+  "name": "c109-catalog",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "update": "node --use-system-ca scripts/update-booth.mjs"
+  }
+}

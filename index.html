@@ -1,0 +1,1402 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="winter">
+<head>
+  <meta charset="UTF-8" />
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=24b02a31-2bc8-4bb6-9e7b-0455ca628484
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>C109 冬コミ #C109 參展品項與價格總覽</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+    :root, [data-theme="winter"] {
+      --bg-page: #f0f5fb;
+      --bg-surface: #ffffff;
+      --bg-surface-alt: #e6eff9;
+      --bg-header: rgba(255, 255, 255, 0.9);
+      --text-main: #0f172a;
+      --text-muted: #475569;
+      --border-color: #cbd5e1;
+      --accent: #0284c7;
+      --accent-hover: #0369a1;
+      --accent-soft: #e0f2fe;
+      --accent-text: #0369a1;
+      --badge-corp-bg: #dbeafe;
+      --badge-corp-text: #1d4ed8;
+      --badge-doujin-bg: #dcfce7;
+      --badge-doujin-text: #15803d;
+      --shadow-card: 0 3px 12px -4px rgba(15, 23, 42, 0.08);
+    }
+
+    [data-theme="dark"] {
+      --bg-page: #0b1120;
+      --bg-surface: #151f32;
+      --bg-surface-alt: #1e293b;
+      --bg-header: rgba(15, 23, 42, 0.92);
+      --text-main: #f1f5f9;
+      --text-muted: #94a3b8;
+      --border-color: #334155;
+      --accent: #38bdf8;
+      --accent-hover: #0ea5e9;
+      --accent-soft: #0c4a6e;
+      --accent-text: #7dd3fc;
+      --badge-corp-bg: #1e3a8a;
+      --badge-corp-text: #bfdbfe;
+      --badge-doujin-bg: #14532d;
+      --badge-doujin-text: #bbf7d0;
+      --shadow-card: 0 6px 20px -4px rgba(0, 0, 0, 0.45);
+    }
+
+    [data-theme="sakura"] {
+      --bg-page: #fdf2f6;
+      --bg-surface: #ffffff;
+      --bg-surface-alt: #fce7f3;
+      --bg-header: rgba(255, 255, 255, 0.92);
+      --text-main: #3b0724;
+      --text-muted: #703b58;
+      --border-color: #f5c2d9;
+      --accent: #db2777;
+      --accent-hover: #be185d;
+      --accent-soft: #fce7f3;
+      --accent-text: #be185d;
+      --badge-corp-bg: #ede9fe;
+      --badge-corp-text: #6d28d9;
+      --badge-doujin-bg: #fce7f3;
+      --badge-doujin-text: #be185d;
+      --shadow-card: 0 4px 16px -4px rgba(157, 23, 77, 0.1);
+    }
+
+    [data-theme="cyber"] {
+      --bg-page: #0d0a1a;
+      --bg-surface: #17122b;
+      --bg-surface-alt: #241c40;
+      --bg-header: rgba(13, 10, 26, 0.92);
+      --text-main: #f5f3ff;
+      --text-muted: #a5b4fc;
+      --border-color: #3f3170;
+      --accent: #a855f7;
+      --accent-hover: #9333ea;
+      --accent-soft: #3b0764;
+      --accent-text: #e9d5ff;
+      --badge-corp-bg: #164e63;
+      --badge-corp-text: #67e8f9;
+      --badge-doujin-bg: #581c87;
+      --badge-doujin-text: #f0abfc;
+      --shadow-card: 0 6px 24px -4px rgba(168, 85, 247, 0.22);
+    }
+
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+
+    .surface {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      box-shadow: var(--shadow-card);
+    }
+    .surface-alt { background-color: var(--bg-surface-alt); }
+    .text-muted { color: var(--text-muted); }
+    .border-theme { border-color: var(--border-color); }
+    .btn-accent { background-color: var(--accent); color: #ffffff; }
+    .btn-accent:hover { background-color: var(--accent-hover); }
+    .pill-active { background-color: var(--accent); color: #ffffff; border-color: var(--accent); }
+    .pill-inactive { background-color: var(--bg-surface); color: var(--text-main); border-color: var(--border-color); }
+    .pill-inactive:hover { background-color: var(--accent-soft); color: var(--accent-text); }
+    .badge-corp { background-color: var(--badge-corp-bg); color: var(--badge-corp-text); }
+    .badge-doujin { background-color: var(--badge-doujin-bg); color: var(--badge-doujin-text); }
+    .header-glass {
+      background-color: var(--bg-header);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-color);
+    }
+    .line-clamp-2 {
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-track { background: var(--bg-page); }
+    ::-webkit-scrollbar-thumb { background: var(--border-color); border-radius: 4px; }
+  </style>
+</head>
+<body class="min-h-screen">
+
+  <!-- Top Navigation -->
+  <header class="sticky top-0 z-40 header-glass">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <div class="w-9 h-9 rounded-xl btn-accent flex items-center justify-center shrink-0 shadow-sm font-extrabold text-sm">
+          C109
+        </div>
+        <div class="min-w-0">
+          <h1 class="text-sm sm:text-base font-bold truncate leading-tight">冬コミ #C109 參展社團與品項總覽</h1>
+          <p class="text-[11px] text-muted truncate hidden sm:block">2026/12/29(二)–31(四) ・ 東京ビッグサイト ・ 零AI生成圖版</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2 shrink-0">
+        <div class="hidden md:flex items-center gap-1 p-1 rounded-xl surface-alt border border-theme" role="group" aria-label="主題切換">
+          <button data-theme-btn="winter" class="theme-btn px-2.5 py-1 rounded-lg text-xs font-medium transition">晴空</button>
+          <button data-theme-btn="dark" class="theme-btn px-2.5 py-1 rounded-lg text-xs font-medium transition">深色</button>
+          <button data-theme-btn="sakura" class="theme-btn px-2.5 py-1 rounded-lg text-xs font-medium transition">粉櫻</button>
+          <button data-theme-btn="cyber" class="theme-btn px-2.5 py-1 rounded-lg text-xs font-medium transition">霓虹</button>
+        </div>
+        <select id="themeSelectMobile" class="md:hidden text-xs font-medium px-2 py-1.5 rounded-lg surface border-theme outline-none" aria-label="切換主題">
+          <option value="winter">晴空</option>
+          <option value="dark">深色</option>
+          <option value="sakura">粉櫻</option>
+          <option value="cyber">霓虹</option>
+        </select>
+
+        <button id="openAddBtn" class="px-3 py-1.5 rounded-xl text-xs font-semibold border border-theme surface hover:opacity-90 flex items-center gap-1.5 transition">
+          <i data-lucide="plus" class="w-3.5 h-3.5"></i>
+          <span class="hidden sm:inline">新增社團</span>
+        </button>
+
+        <button id="openCartBtn" class="px-3 py-1.5 rounded-xl text-xs font-semibold btn-accent flex items-center gap-1.5 shadow-sm transition">
+          <i data-lucide="shopping-bag" class="w-3.5 h-3.5"></i>
+          <span>清單</span>
+          <span id="cartCountBadge" class="px-1.5 py-0.5 rounded-full bg-white/25 text-[11px] font-bold">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Compact Header Banner (No AI-generated image) -->
+  <section class="border-b border-theme surface-alt">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-6 flex flex-col md:flex-row md:items-center justify-between gap-4">
+      <div class="space-y-1.5">
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="px-2.5 py-0.5 rounded-full btn-accent text-[11px] font-bold tracking-wide">COMIC MARKET 109</span>
+          <span class="px-2.5 py-0.5 rounded-full surface border border-theme text-[11px] font-medium">2026/12/29–12/31</span>
+          <span class="px-2.5 py-0.5 rounded-full bg-amber-500/15 text-amber-600 dark:text-amber-400 text-[11px] font-bold">東4–6館整修閉鎖</span>
+          <span id="lastUpdatedBadge" class="px-2.5 py-0.5 rounded-full bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 text-[11px] font-bold"></span>
+        </div>
+        <h2 class="text-xl sm:text-2xl font-extrabold tracking-tight">X（#C109／#C109お品書き）與各站實蒐目錄</h2>
+        <p class="text-xs sm:text-sm text-muted max-w-3xl">
+          確實彙整來自 X 貼文彙整（アニメ業界本 1〜3日目）、note、PR TIMES、電擊 Online、Melonbooks 與社團官網之公開資訊。<strong>未取得原圖者保留純文字空位</strong>（絕不自行生成替代圖），可貼上原圖網址或上傳本機宣傳圖置換；<strong>無公開售價者統一標註「未公開」</strong>。
+        </p>
+      </div>
+
+      <div class="flex items-center gap-3 shrink-0">
+        <div class="surface rounded-2xl px-4 py-3 text-center min-w-[88px]">
+          <p id="statExhibitors" class="text-xl font-extrabold" style="color: var(--accent);">0</p>
+          <p class="text-[10px] text-muted font-medium">個社團/企業</p>
+        </div>
+        <div class="surface rounded-2xl px-4 py-3 text-center min-w-[88px]">
+          <p id="statItems" class="text-xl font-extrabold" style="color: var(--accent);">0</p>
+          <p class="text-[10px] text-muted font-medium">項品項紀錄</p>
+        </div>
+        <div class="surface rounded-2xl px-4 py-3 text-center min-w-[88px]">
+          <p id="statUnpriced" class="text-xl font-extrabold text-amber-500">0</p>
+          <p class="text-[10px] text-muted font-medium">項價格未公開</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 py-5 space-y-5">
+
+    <!-- Filter Controls -->
+    <section class="surface rounded-2xl p-4 space-y-3">
+      <div class="flex flex-col lg:flex-row gap-3">
+        <div class="relative flex-1">
+          <i data-lucide="search" class="w-4 h-4 text-muted absolute left-3 top-1/2 -translate-y-1/2"></i>
+          <input id="searchInput" type="text" placeholder="搜尋社團名稱、繪師／監督、@X帳號、攤號（如 東1 ア-27ab）、作品或品項..." class="w-full pl-9 pr-9 py-2 rounded-xl surface-alt border border-theme text-sm outline-none focus:ring-2 focus:ring-sky-500/40" />
+          <button id="clearSearchBtn" class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 text-muted hover:opacity-70" title="清除搜尋">
+            <i data-lucide="x" class="w-4 h-4"></i>
+          </button>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2">
+          <select id="categoryFilter" class="px-3 py-2 rounded-xl surface-alt border border-theme text-xs font-medium outline-none">
+            <option value="ALL">所有分類</option>
+            <option value="動畫業界本">動畫業界本</option>
+            <option value="偶像・音樂">偶像・音樂</option>
+            <option value="遊戲・RPG">遊戲・RPG</option>
+            <option value="復古・鐵道">復古・鐵道</option>
+            <option value="插畫・寫真">插畫・寫真</option>
+            <option value="漫畫・小說">漫畫・小說</option>
+            <option value="評論・資訊">評論・資訊</option>
+            <option value="VTuber・實況">VTuber・實況</option>
+          </select>
+
+          <select id="priceFilter" class="px-3 py-2 rounded-xl surface-alt border border-theme text-xs font-medium outline-none">
+            <option value="ALL">所有價格狀態</option>
+            <option value="PRICED">僅顯示已有公開價格</option>
+            <option value="UNPRICED">含價格「未公開」</option>
+            <option value="LOW">含 ¥1,000 以下</option>
+            <option value="MID">含 ¥1,001–¥5,000</option>
+            <option value="HIGH">含 ¥5,001 以上</option>
+          </select>
+
+          <select id="sortSelect" class="px-3 py-2 rounded-xl surface-alt border border-theme text-xs font-medium outline-none">
+            <option value="DEFAULT">預設排序（企業優先）</option>
+            <option value="DAY">依展出日期</option>
+            <option value="HALL">依館別／攤號</option>
+            <option value="PRICE_ASC">最低公開價 由低到高</option>
+            <option value="PRICE_DESC">最高公開價 由高到低</option>
+            <option value="ITEMS">品項數量 多到少</option>
+          </select>
+
+          <div class="flex items-center p-1 rounded-xl surface-alt border border-theme">
+            <button id="viewGridBtn" class="px-2.5 py-1 rounded-lg text-xs font-semibold flex items-center gap-1 pill-active transition">
+              <i data-lucide="layout-grid" class="w-3.5 h-3.5"></i> 卡片
+            </button>
+            <button id="viewTableBtn" class="px-2.5 py-1 rounded-lg text-xs font-semibold flex items-center gap-1 transition">
+              <i data-lucide="table-2" class="w-3.5 h-3.5"></i> 表格
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Day & Type Pills -->
+      <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-theme">
+        <div class="flex flex-wrap items-center gap-1.5">
+          <span class="text-xs font-semibold text-muted mr-1">日程：</span>
+          <button data-day="ALL" class="day-pill px-3 py-1 rounded-full text-xs font-semibold border pill-active transition">全部日期</button>
+          <button data-day="1" class="day-pill px-3 py-1 rounded-full text-xs font-semibold border pill-inactive transition">1日目 (12/29)</button>
+          <button data-day="2" class="day-pill px-3 py-1 rounded-full text-xs font-semibold border pill-inactive transition">2日目 (12/30)</button>
+          <button data-day="3" class="day-pill px-3 py-1 rounded-full text-xs font-semibold border pill-inactive transition">3日目 (12/31)</button>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-1.5">
+          <span class="text-xs font-semibold text-muted mr-1">類型：</span>
+          <button data-type="ALL" class="type-pill px-3 py-1 rounded-full text-xs font-semibold border pill-active transition">全部</button>
+          <button data-type="corporate" class="type-pill px-3 py-1 rounded-full text-xs font-semibold border pill-inactive transition">企業攤位</button>
+          <button data-type="doujin" class="type-pill px-3 py-1 rounded-full text-xs font-semibold border pill-inactive transition">同人社團</button>
+          <button data-source="ALL" class="source-pill px-2.5 py-1 rounded-full text-xs font-semibold border pill-active transition">全來源</button>
+          <button data-source="BOOTH" class="source-pill px-2.5 py-1 rounded-full text-xs font-semibold border pill-inactive transition">BOOTH</button>
+          <button data-source="X" class="source-pill px-2.5 py-1 rounded-full text-xs font-semibold border pill-inactive transition">X 情報</button>
+          <button id="hasImgOnlyBtn" class="px-3 py-1 rounded-full text-xs font-semibold border pill-inactive flex items-center gap-1 transition"><i data-lucide="image" class="w-3 h-3"></i> 僅有原圖</button>
+          <button id="favOnlyBtn" class="px-3 py-1 rounded-full text-xs font-semibold border pill-inactive flex items-center gap-1 transition">
+            <i data-lucide="heart" class="w-3 h-3"></i> 已收藏 (<span id="favCount">0</span>)
+          </button>
+          <button id="resetFiltersBtn" class="px-2.5 py-1 rounded-full text-xs font-medium text-muted hover:underline">重置條件</button>
+        </div>
+      </div>
+
+      <!-- FX Rate & Quick Search on X -->
+      <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-theme text-xs">
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="text-muted font-medium">直達 X 搜尋：</span>
+          <a href="https://x.com/search?q=%23C109%20%E3%81%8A%E5%93%81%E6%9B%B8%E3%81%8D&f=live" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-lg surface-alt border border-theme hover:opacity-80 flex items-center gap-1 font-medium">
+            #C109 お品書き <i data-lucide="external-link" class="w-3 h-3"></i>
+          </a>
+          <a href="https://x.com/search?q=%23C109%E3%81%8A%E5%93%81%E6%9B%B8%E3%81%8D&f=live" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-lg surface-alt border border-theme hover:opacity-80 flex items-center gap-1 font-medium">
+            #C109お品書き <i data-lucide="external-link" class="w-3 h-3"></i>
+          </a>
+          <a href="https://x.com/search?q=%23C109%E6%96%B0%E5%88%8A&f=live" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-lg surface-alt border border-theme hover:opacity-80 flex items-center gap-1 font-medium">
+            #C109新刊 <i data-lucide="external-link" class="w-3 h-3"></i>
+          </a>
+        </div>
+        <div class="flex items-center gap-2">
+          <label class="text-muted whitespace-nowrap">匯率 1 JPY ≈</label>
+          <input id="fxRateInput" type="number" step="0.005" min="0.05" max="1" value="0.215" class="w-16 px-2 py-1 rounded-lg surface-alt border border-theme text-xs font-semibold text-center outline-none" />
+          <span class="text-muted">TWD</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Result Summary -->
+    <div class="flex items-center justify-between text-xs text-muted px-1">
+      <span id="resultSummary">顯示 0 個攤位</span>
+      <span>價格若原貼文未標明，統一標示為「未公開」</span>
+    </div>
+
+    <!-- Grid View -->
+    <section id="gridContainer" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4"></section>
+
+    <!-- Table View -->
+    <section id="tableContainer" class="hidden surface rounded-2xl overflow-hidden">
+      <div class="overflow-x-auto">
+        <table class="w-full text-left border-collapse text-xs">
+          <thead>
+            <tr class="surface-alt border-b border-theme text-muted">
+              <th class="py-3 px-4 font-semibold whitespace-nowrap">社團 / 企業</th>
+              <th class="py-3 px-3 font-semibold whitespace-nowrap">日程・攤號</th>
+              <th class="py-3 px-3 font-semibold whitespace-nowrap">分類</th>
+              <th class="py-3 px-3 font-semibold">品項與價格（點品項加入清單）</th>
+              <th class="py-3 px-4 font-semibold text-right whitespace-nowrap">操作</th>
+            </tr>
+          </thead>
+          <tbody id="tableBody" class="divide-y" style="border-color: var(--border-color);"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Pagination / Load More -->
+    <div id="loadMoreWrap" class="hidden flex flex-wrap items-center justify-center gap-3 py-4">
+      <button id="loadMoreBtn" type="button" class="px-5 py-2.5 rounded-xl btn-accent text-xs font-bold shadow-sm hover:opacity-90 transition">載入更多攤位</button>
+      <button id="showAllBtn" type="button" class="px-4 py-2.5 rounded-xl surface border border-theme text-xs font-semibold hover:opacity-80 transition">顯示全部</button>
+    </div>
+
+    <!-- Empty State -->
+    <div id="emptyState" class="hidden surface rounded-2xl p-12 text-center">
+      <i data-lucide="search-x" class="w-10 h-10 mx-auto text-muted mb-3"></i>
+      <p class="font-bold text-base">找不到符合篩選條件的攤位</p>
+      <p class="text-xs text-muted mt-1">請嘗試放寬關鍵字、價格狀態或日期篩選。</p>
+      <button id="emptyResetBtn" class="mt-4 px-4 py-2 rounded-xl btn-accent text-xs font-semibold">顯示全部攤位</button>
+    </div>
+
+  </main>
+
+  <footer class="max-w-7xl mx-auto px-4 sm:px-6 py-8 text-center text-xs text-muted space-y-1">
+    <p>資料來源：X 公開告知彙整（animegyokaihon-clarinht.jimdofree.com 1〜3日目）、note.com、PR TIMES、電擊 Online、Melonbooks、社團官網（查核基準：2026/12/25）。</p>
+    <p>本頁面絕不自動生成虛構宣傳圖；當日頒布物、價格與限制請以各社團 X 最新公告及會場標示為準。</p>
+  </footer>
+
+  <!-- Detail Modal -->
+  <div id="detailModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 bg-slate-950/70 backdrop-blur-sm">
+    <div class="surface rounded-2xl max-w-4xl w-full max-h-[90vh] flex flex-col overflow-hidden shadow-2xl">
+      <div class="px-5 py-4 border-b border-theme flex items-center justify-between gap-3">
+        <div class="min-w-0">
+          <div class="flex flex-wrap items-center gap-1.5 mb-1" id="modalBadges"></div>
+          <h3 id="modalTitle" class="text-lg font-extrabold truncate"></h3>
+        </div>
+        <button id="closeDetailBtn" class="p-2 rounded-xl surface-alt hover:opacity-80 shrink-0" aria-label="關閉">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <div class="overflow-y-auto p-5 space-y-5 flex-1">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-5">
+          <!-- Promo Image Panel -->
+          <div class="md:col-span-5 space-y-3">
+            <div id="modalImgWrapper" class="relative rounded-xl overflow-hidden border border-theme surface-alt min-h-[180px] flex items-center justify-center">
+              <img id="modalImg" src="" referrerpolicy="no-referrer" alt="原社團宣傳圖" class="hidden w-full max-h-80 object-contain cursor-zoom-in" />
+              <div id="modalNoImg" class="p-6 text-center text-muted space-y-2">
+                <i data-lucide="image-off" class="w-8 h-8 mx-auto opacity-50"></i>
+                <p class="text-xs font-semibold">未取得原社團宣傳圖</p>
+                <p class="text-[11px] leading-relaxed">依指示不自動生成替代圖片。<br>請點擊下方原告知前往 X 查看，或手動貼上/上傳原圖。</p>
+              </div>
+              <button id="zoomImgBtn" class="hidden absolute bottom-2 right-2 p-1.5 rounded-lg bg-slate-900/75 text-white hover:bg-slate-900 transition" title="放大檢視">
+                <i data-lucide="maximize-2" class="w-3.5 h-3.5"></i>
+              </button>
+            </div>
+
+            <div id="modalGallery" class="hidden flex items-center gap-2 overflow-x-auto pb-1"></div>
+
+            <!-- Replace with Original Promo Image -->
+            <div class="p-3 rounded-xl surface-alt border border-theme space-y-2">
+              <p class="text-[11px] font-bold flex items-center gap-1">
+                <i data-lucide="image-plus" class="w-3.5 h-3.5" style="color: var(--accent);"></i>
+                手動匯入原社團お品書き宣傳圖
+              </p>
+              <div class="flex gap-1.5">
+                <input id="customImgUrlInput" type="url" placeholder="貼上 X / 官網圖片網址 (https://...)" class="flex-1 px-2.5 py-1.5 rounded-lg surface border border-theme text-xs outline-none" />
+                <button id="applyImgUrlBtn" class="px-2.5 py-1.5 rounded-lg btn-accent text-xs font-semibold shrink-0">套用</button>
+              </div>
+              <div class="flex items-center justify-between gap-2 pt-1">
+                <label class="cursor-pointer px-2.5 py-1 rounded-lg surface border border-theme text-[11px] font-medium hover:opacity-80 flex items-center gap-1">
+                  <i data-lucide="upload" class="w-3 h-3"></i> 上傳本機圖片
+                  <input id="customImgFileInput" type="file" accept="image/*" class="hidden" />
+                </label>
+                <button id="resetImgBtn" class="text-[11px] text-muted hover:underline">清除已匯入圖片</button>
+              </div>
+            </div>
+
+            <div class="space-y-1.5 text-xs">
+              <div id="modalMeta" class="space-y-1 text-muted"></div>
+              <div id="modalLinks" class="flex flex-wrap gap-2 pt-2"></div>
+            </div>
+          </div>
+
+          <!-- Items List -->
+          <div class="md:col-span-7 space-y-3">
+            <div class="flex items-center justify-between">
+              <h4 class="font-bold text-sm">預計販售品項與價格</h4>
+              <span id="modalItemCount" class="text-xs text-muted"></span>
+            </div>
+            <div id="modalItemsList" class="divide-y rounded-xl border border-theme overflow-hidden surface" style="border-color: var(--border-color);"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Image Lightbox with High-Res Zoom -->
+  <div id="lightbox" class="hidden fixed inset-0 z-[60] bg-black/95 flex flex-col">
+    <div class="px-4 py-3 flex items-center justify-between gap-3 bg-black/80 border-b border-white/10 text-white shrink-0">
+      <div class="flex items-center gap-2 flex-wrap">
+        <span id="lightboxRes" class="text-[11px] font-mono text-slate-300 px-2 py-0.5 rounded bg-white/10">載入原圖中…</span>
+        <button type="button" data-zoom="fit" class="zoom-btn px-2.5 py-1 rounded-lg text-xs font-semibold bg-sky-600 text-white">適應螢幕</button>
+        <button type="button" data-zoom="100" class="zoom-btn px-2.5 py-1 rounded-lg text-xs font-semibold bg-white/15 hover:bg-white/25">100%</button>
+        <button type="button" data-zoom="150" class="zoom-btn px-2.5 py-1 rounded-lg text-xs font-semibold bg-white/15 hover:bg-white/25">150%</button>
+        <button type="button" data-zoom="200" class="zoom-btn px-2.5 py-1 rounded-lg text-xs font-semibold bg-white/15 hover:bg-white/25">200%</button>
+      </div>
+      <div class="flex items-center gap-2">
+        <a id="lightboxRawLink" href="" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-lg text-xs font-semibold bg-white/15 hover:bg-white/25 flex items-center gap-1">
+          開原圖 <i data-lucide="external-link" class="w-3 h-3"></i>
+        </a>
+        <button type="button" id="closeLightboxBtn" class="p-1.5 rounded-full bg-white/15 text-white hover:bg-white/25" aria-label="關閉">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+    </div>
+    <div id="lightboxScroll" class="flex-1 overflow-auto flex items-center justify-center p-4">
+      <img id="lightboxImg" src="" referrerpolicy="no-referrer" alt="放大預覽" class="max-w-full max-h-full object-contain rounded-lg shadow-2xl transition-all duration-150" />
+    </div>
+  </div>
+
+  <!-- Shopping List Drawer -->
+  <div id="cartDrawer" class="hidden fixed inset-0 z-50 flex justify-end bg-slate-950/60 backdrop-blur-sm">
+    <div class="surface w-full max-w-md h-full flex flex-col shadow-2xl">
+      <div class="px-5 py-4 border-b border-theme flex items-center justify-between">
+        <div>
+          <h3 class="font-extrabold text-base flex items-center gap-2">
+            <i data-lucide="shopping-bag" class="w-4 h-4" style="color: var(--accent);"></i>
+            我的 C109 採購清單
+          </h3>
+          <p class="text-[11px] text-muted">未公開價格品項不計入金額，會場請再確認</p>
+        </div>
+        <button id="closeCartBtn" class="p-2 rounded-xl surface-alt hover:opacity-80">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <div id="cartItemsContainer" class="flex-1 overflow-y-auto p-4 space-y-3"></div>
+
+      <div class="p-4 border-t border-theme surface-alt space-y-3">
+        <div class="flex items-end justify-between">
+          <div>
+            <p class="text-xs text-muted">已公開價格小計</p>
+            <p id="cartTotalTwd" class="text-xs text-muted">約 NT$ 0</p>
+          </div>
+          <p id="cartTotalJpy" class="text-2xl font-extrabold" style="color: var(--accent);">¥0</p>
+        </div>
+        <button id="shareCartLinkBtn" type="button" class="w-full py-2 rounded-xl btn-accent text-xs font-bold flex items-center justify-center gap-1.5 hover:opacity-90 transition">
+          <i data-lucide="share-2" class="w-3.5 h-3.5"></i> 複製採購清單分享連結
+        </button>
+        <div class="grid grid-cols-3 gap-2">
+          <button id="copyCartBtn" class="col-span-1 py-2 rounded-xl surface border border-theme text-xs font-semibold hover:opacity-80 flex items-center justify-center gap-1">
+            <i data-lucide="copy" class="w-3.5 h-3.5"></i> 複製文字
+          </button>
+          <button id="exportCartJsonBtn" class="col-span-1 py-2 rounded-xl surface border border-theme text-xs font-semibold hover:opacity-80 flex items-center justify-center gap-1">
+            <i data-lucide="download" class="w-3.5 h-3.5"></i> 匯出JSON
+          </button>
+          <button id="clearCartBtn" class="col-span-1 py-2 rounded-xl border border-rose-500/40 text-rose-500 text-xs font-semibold hover:bg-rose-500/10">
+            清空清單
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Add Custom Circle Modal -->
+  <div id="addModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/70 backdrop-blur-sm">
+    <div class="surface rounded-2xl max-w-lg w-full max-h-[90vh] flex flex-col overflow-hidden shadow-2xl">
+      <div class="px-5 py-4 border-b border-theme flex items-center justify-between">
+        <h3 class="font-extrabold text-base">新增 X #C109 社團</h3>
+        <button id="closeAddBtn" class="p-2 rounded-xl surface-alt hover:opacity-80">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+      <form id="addCircleForm" class="p-5 overflow-y-auto space-y-3 text-xs">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block font-semibold mb-1">社團／攤位名稱 *</label>
+            <input name="name" required placeholder="例：サークル○○" class="w-full px-3 py-2 rounded-xl surface-alt border border-theme outline-none" />
+          </div>
+          <div>
+            <label class="block font-semibold mb-1">作者／@X帳號</label>
+            <input name="author" placeholder="例：@example" class="w-full px-3 py-2 rounded-xl surface-alt border border-theme outline-none" />
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+          <div>
+            <label class="block font-semibold mb-1">類型</label>
+            <select name="type" class="w-full px-2.5 py-2 rounded-xl surface-alt border border-theme outline-none">
+              <option value="doujin">同人社團</option>
+              <option value="corporate">企業攤位</option>
+            </select>
+          </div>
+          <div>
+            <label class="block font-semibold mb-1">參展日</label>
+            <select name="days" class="w-full px-2.5 py-2 rounded-xl surface-alt border border-theme outline-none">
+              <option value="1">1日目 (12/29)</option>
+              <option value="2">2日目 (12/30)</option>
+              <option value="3">3日目 (12/31)</option>
+              <option value="1,2,3">全日程 (12/29–31)</option>
+            </select>
+          </div>
+          <div>
+            <label class="block font-semibold mb-1">分類</label>
+            <select name="category" class="w-full px-2.5 py-2 rounded-xl surface-alt border border-theme outline-none">
+              <option value="動畫業界本">動畫業界本</option>
+              <option value="插畫・寫真">插畫・寫真</option>
+              <option value="漫畫・小說">漫畫・小說</option>
+              <option value="評論・資訊">評論・資訊</option>
+              <option value="偶像・音樂">偶像・音樂</option>
+              <option value="遊戲・RPG">遊戲・RPG</option>
+              <option value="復古・鐵道">復古・鐵道</option>
+              <option value="VTuber・實況">VTuber・實況</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block font-semibold mb-1">攤位編號 *</label>
+            <input name="space" required placeholder="例：東1 ア-01a" class="w-full px-3 py-2 rounded-xl surface-alt border border-theme outline-none" />
+          </div>
+          <div>
+            <label class="block font-semibold mb-1">原告知 / X 貼文網址</label>
+            <input name="sourceUrl" type="url" placeholder="https://x.com/..." class="w-full px-3 py-2 rounded-xl surface-alt border border-theme outline-none" />
+          </div>
+        </div>
+
+        <div>
+          <label class="block font-semibold mb-1">原社團宣傳圖網址（選填）</label>
+          <input name="promoUrl" type="url" placeholder="https://pbs.twimg.com/..." class="w-full px-3 py-2 rounded-xl surface-alt border border-theme outline-none" />
+        </div>
+
+        <div>
+          <label class="block font-semibold mb-1">販售品項與價格（每行一項：品項名稱 | 價格數字；無價格留空將顯示未公開）*</label>
+          <textarea name="itemsRaw" required rows="4" placeholder="新刊イラスト本 | 500&#10;新刊セット |" class="w-full px-3 py-2 rounded-xl surface-alt border border-theme outline-none font-mono"></textarea>
+        </div>
+
+        <div class="flex justify-end gap-2 pt-2">
+          <button type="button" id="cancelAddBtn" class="px-4 py-2 rounded-xl surface-alt border border-theme font-semibold">取消</button>
+          <button type="submit" class="px-4 py-2 rounded-xl btn-accent font-semibold">加入總覽</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="hidden fixed bottom-5 left-1/2 -translate-x-1/2 z-[70] px-4 py-2.5 rounded-xl bg-slate-900 text-white text-xs font-semibold shadow-lg"></div>
+
+  <script src="./data/exhibitors.js"></script>
+  <script>
+    const storage = {
+      get(key, fallback) {
+        try {
+          const val = localStorage.getItem(key);
+          return val ? JSON.parse(val) : fallback;
+        } catch (e) { return fallback; }
+      },
+      set(key, val) {
+        try { localStorage.setItem(key, JSON.stringify(val)); } catch (e) {}
+      }
+    };
+
+    let state = {
+      exhibitors: [...(window.INITIAL_EXHIBITORS || []), ...storage.get("c109_v2_custom", [])],
+      customImages: storage.get("c109_v2_images", {}),
+      favorites: new Set(storage.get("c109_v2_favs", [])),
+      cart: storage.get("c109_v2_cart", {}),
+      theme: storage.get("c109_theme", "winter"),
+      fxRate: storage.get("c109_fx", 0.215),
+      search: "",
+      day: "ALL",
+      type: "ALL",
+      category: "ALL",
+      price: "ALL",
+      sort: "DEFAULT",
+      favOnly: false,
+      hasImgOnly: false,
+      source: "ALL",
+      pageLimit: 60,
+      viewMode: "grid",
+      activeExhibitorId: null
+    };
+
+    function escapeHtml(str) {
+      return String(str ?? "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    function isPriced(price) {
+      return typeof price === "number" && !Number.isNaN(price) && price > 0;
+    }
+
+    function formatYen(amount) {
+      if (!isPriced(amount)) return "未公開";
+      return "¥" + Number(amount).toLocaleString("ja-JP");
+    }
+
+    function formatDayBadges(days) {
+      if (days.length === 3) return `<span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-indigo-500/15 text-indigo-500">全3日</span>`;
+      const labels = { 1: "1日目", 2: "2日目", 3: "3日目" };
+      const colors = {
+        1: "bg-sky-500/15 text-sky-600 dark:text-sky-300",
+        2: "bg-emerald-500/15 text-emerald-600 dark:text-emerald-300",
+        3: "bg-amber-500/15 text-amber-600 dark:text-amber-300"
+      };
+      return days.map(d => `<span class="px-2 py-0.5 rounded-full text-[10px] font-bold ${colors[d] || ''}">${labels[d] || d}</span>`).join("");
+    }
+
+    function getExhibitorImage(ex) {
+      return state.customImages[ex.id] || ex.image || null;
+    }
+
+    function showToast(msg) {
+      const t = document.getElementById("toast");
+      t.textContent = msg;
+      t.classList.remove("hidden");
+      clearTimeout(showToast._timer);
+      showToast._timer = setTimeout(() => t.classList.add("hidden"), 2200);
+    }
+
+    function applyTheme(theme) {
+      state.theme = theme;
+      document.documentElement.setAttribute("data-theme", theme);
+      storage.set("c109_theme", theme);
+      document.querySelectorAll(".theme-btn").forEach(btn => {
+        const active = btn.dataset.themeBtn === theme;
+        btn.classList.toggle("btn-accent", active);
+        btn.classList.toggle("shadow-sm", active);
+        btn.classList.toggle("text-muted", !active);
+      });
+      const sel = document.getElementById("themeSelectMobile");
+      if (sel) sel.value = theme;
+    }
+
+    function getFilteredExhibitors() {
+      const q = state.search.trim().toLowerCase();
+      let list = state.exhibitors.filter(ex => {
+        if (state.day !== "ALL" && !ex.days.includes(Number(state.day))) return false;
+        if (state.type !== "ALL" && ex.type !== state.type) return false;
+        if (state.source === "BOOTH" && !(ex.sourceUrl || "").includes("booth.pm") && !ex.boothUrl) return false;
+        if (state.source === "X" && !ex.xHandle && !(ex.sourceUrl || "").includes("x.com") && !(ex.sourceUrl || "").includes("twitter.com")) return false;
+        if (state.category !== "ALL" && ex.category !== state.category) return false;
+        if (state.favOnly && !state.favorites.has(ex.id)) return false;
+        if (state.hasImgOnly && !getExhibitorImage(ex)) return false;
+
+        if (state.price !== "ALL") {
+          const pricedList = ex.items.map(i => i.price).filter(isPriced);
+          const hasUnpriced = ex.items.some(i => !isPriced(i.price));
+          if (state.price === "PRICED" && pricedList.length === 0) return false;
+          if (state.price === "UNPRICED" && !hasUnpriced) return false;
+          if (state.price === "LOW" && !pricedList.some(p => p <= 1000)) return false;
+          if (state.price === "MID" && !pricedList.some(p => p >= 1001 && p <= 5000)) return false;
+          if (state.price === "HIGH" && !pricedList.some(p => p >= 5001)) return false;
+        }
+
+        if (q) {
+          const hay = [
+            ex.name, ex.author, ex.space, ex.hall, ex.category, ex.perk, ex.payment, ex.xHandle,
+            ...ex.items.map(i => i.name + " " + (i.tag || ""))
+          ].join(" ").toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      const minPrice = ex => {
+        const ps = ex.items.map(i => i.price).filter(isPriced);
+        return ps.length ? Math.min(...ps) : 999999;
+      };
+      const maxPrice = ex => {
+        const ps = ex.items.map(i => i.price).filter(isPriced);
+        return ps.length ? Math.max(...ps) : 0;
+      };
+
+      if (state.sort === "DAY") {
+        list.sort((a, b) => a.days[0] - b.days[0] || (a.type === "corporate" ? -1 : 1));
+      } else if (state.sort === "HALL") {
+        list.sort((a, b) => String(a.space).localeCompare(String(b.space), "ja"));
+      } else if (state.sort === "PRICE_ASC") {
+        list.sort((a, b) => minPrice(a) - minPrice(b));
+      } else if (state.sort === "PRICE_DESC") {
+        list.sort((a, b) => maxPrice(b) - maxPrice(a));
+      } else if (state.sort === "ITEMS") {
+        list.sort((a, b) => b.items.length - a.items.length);
+      } else {
+        list.sort((a, b) => (Boolean(getExhibitorImage(b)) - Boolean(getExhibitorImage(a))) || (a.type === b.type ? 0 : a.type === "corporate" ? -1 : 1));
+      }
+      return list;
+    }
+
+    function updateStats() {
+      document.getElementById("statExhibitors").textContent = state.exhibitors.length;
+      const allItems = state.exhibitors.flatMap(e => e.items);
+      document.getElementById("statItems").textContent = allItems.length;
+      document.getElementById("statUnpriced").textContent = allItems.filter(i => !isPriced(i.price)).length;
+      document.getElementById("favCount").textContent = state.favorites.size;
+      document.getElementById("cartCountBadge").textContent = Object.values(state.cart).reduce((a, b) => a + b, 0);
+    }
+
+    function addToCart(exhibitorId, itemId) {
+      const key = `${exhibitorId}::${itemId}`;
+      state.cart[key] = (state.cart[key] || 0) + 1;
+      storage.set("c109_v2_cart", state.cart);
+      updateStats();
+      showToast("已加入 C109 採購清單");
+      if (!document.getElementById("cartDrawer").classList.contains("hidden")) renderCart();
+    }
+
+    function toggleFavorite(exhibitorId) {
+      if (state.favorites.has(exhibitorId)) state.favorites.delete(exhibitorId);
+      else state.favorites.add(exhibitorId);
+      storage.set("c109_v2_favs", Array.from(state.favorites));
+      render();
+    }
+
+    function renderGrid(list) {
+      const container = document.getElementById("gridContainer");
+      container.innerHTML = list.map(ex => {
+        const isFav = state.favorites.has(ex.id);
+        const imgUrl = getExhibitorImage(ex);
+        const previewItems = ex.items.slice(0, 4);
+        const remain = ex.items.length - previewItems.length;
+
+        return `
+          <article class="surface rounded-2xl overflow-hidden flex flex-col transition hover:-translate-y-0.5">
+            <!-- Promo Image Slot (strictly NO AI generated images) -->
+            ${imgUrl ? `
+              <div class="relative h-40 surface-alt overflow-hidden cursor-pointer" data-open-detail="${escapeHtml(ex.id)}">
+                <img src="${escapeHtml(imgUrl)}" referrerpolicy="no-referrer" alt="${escapeHtml(ex.name)}" class="w-full h-full object-cover bg-slate-100 dark:bg-slate-800" loading="lazy" />
+                <div class="absolute top-2 left-2 flex items-center gap-1 flex-wrap"><span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-emerald-600/90 text-white">${state.customImages[ex.id] ? "已匯入原圖" : "原宣傳圖"}</span><span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-slate-900/75 text-white">${escapeHtml(ex.space)}</span></div>
+                <button type="button" data-toggle-fav="${escapeHtml(ex.id)}" class="absolute top-2 right-2 w-7 h-7 rounded-full flex items-center justify-center bg-black/50 text-white">
+                  <i data-lucide="heart" class="w-3.5 h-3.5 ${isFav ? 'fill-rose-500 text-rose-500' : ''}"></i>
+                </button>
+              </div>
+            ` : `
+              <div class="px-4 py-3 surface-alt border-b border-theme flex items-center justify-between gap-2">
+                <div class="flex items-center gap-1.5 flex-wrap">
+                  <span class="px-2 py-0.5 rounded-full text-[10px] font-bold ${ex.type === 'corporate' ? 'badge-corp' : 'badge-doujin'}">
+                    ${ex.type === 'corporate' ? '企業攤位' : '同人社團'}
+                  </span>
+                  ${formatDayBadges(ex.days)}
+                  <span class="px-2 py-0.5 rounded-md surface border border-theme text-[10px] font-semibold">
+                    ${escapeHtml(ex.space)}
+                  </span>
+                </div>
+                <button type="button" data-toggle-fav="${escapeHtml(ex.id)}" class="p-1.5 rounded-full surface border border-theme hover:opacity-80 shrink-0" title="收藏社團">
+                  <i data-lucide="heart" class="w-3.5 h-3.5 ${isFav ? 'fill-rose-500 text-rose-500' : 'text-muted'}"></i>
+                </button>
+              </div>
+            `}
+
+            <!-- Body -->
+            <div class="p-4 flex flex-col flex-1 gap-3">
+              <div>
+                <div class="flex items-start justify-between gap-2">
+                  <h3 class="font-bold text-sm leading-snug line-clamp-2 cursor-pointer hover:underline" data-open-detail="${escapeHtml(ex.id)}">
+                    ${escapeHtml(ex.name)}
+                  </h3>
+                </div>
+                <p class="text-[11px] text-muted mt-0.5 flex items-center gap-1.5 flex-wrap">
+                  <span>${escapeHtml(ex.category)}</span>
+                  ${ex.author && ex.author !== '企業攤位' && ex.author !== '同人社團' ? `<span>・${escapeHtml(ex.author)}</span>` : ''}
+                  ${!imgUrl ? `<span class="opacity-75">・無原圖（不自動生成）</span>` : ''}
+                </p>
+              </div>
+
+              <!-- Quick Item Preview -->
+              <ul class="space-y-1.5 text-xs flex-1">
+                ${previewItems.map(item => `
+                  <li class="flex items-center justify-between gap-2 py-1 px-2 rounded-lg surface-alt">
+                    <span class="truncate" title="${escapeHtml(item.name)}">${escapeHtml(item.name)}</span>
+                    <div class="flex items-center gap-1.5 shrink-0">
+                      <span class="font-bold tabular-nums ${isPriced(item.price) ? '' : 'text-amber-500'}" style="${isPriced(item.price) ? 'color: var(--accent);' : ''}">${formatYen(item.price)}</span>
+                      <button type="button" data-add-item="${escapeHtml(ex.id)}::${escapeHtml(item.id)}" class="w-5 h-5 rounded-md btn-accent flex items-center justify-center text-white text-xs font-bold hover:opacity-90" title="加入清單">+</button>
+                    </div>
+                  </li>
+                `).join("")}
+                ${remain > 0 ? `<li class="text-[11px] text-muted px-1">還有 ${remain} 項品項…</li>` : ''}
+              </ul>
+
+              <!-- Actions -->
+              <div class="flex items-center justify-between gap-1.5 pt-2 border-t border-theme">
+                <button type="button" data-open-detail="${escapeHtml(ex.id)}" class="flex-1 py-1.5 px-2.5 rounded-xl surface-alt border border-theme text-xs font-semibold hover:opacity-80 transition">
+                  詳情 / 匯入原圖
+                </button>
+                ${ex.xHandle ? `
+                  <a href="https://x.com/${escapeHtml(ex.xHandle)}" target="_blank" rel="noopener noreferrer" class="py-1.5 px-2.5 rounded-xl surface border border-theme text-xs font-semibold hover:opacity-80 flex items-center gap-1" title="前往 X 帳號">
+                    X
+                  </a>
+                ` : ''}
+                ${ex.sourceUrl ? `
+                  <a href="${escapeHtml(ex.sourceUrl)}" target="_blank" rel="noopener noreferrer" class="py-1.5 px-2.5 rounded-xl btn-accent text-xs font-semibold flex items-center gap-1 transition">
+                    來源 <i data-lucide="external-link" class="w-3 h-3"></i>
+                  </a>
+                ` : ''}
+              </div>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    function renderTable(list) {
+      const tbody = document.getElementById("tableBody");
+      tbody.innerHTML = list.map(ex => {
+        const isFav = state.favorites.has(ex.id);
+        return `
+          <tr class="hover:opacity-95">
+            <td class="py-3 px-4 align-top max-w-[230px]">
+              <p class="font-bold cursor-pointer hover:underline" data-open-detail="${escapeHtml(ex.id)}">${escapeHtml(ex.name)}</p>
+              <p class="text-[11px] text-muted">${escapeHtml(ex.author)}</p>
+              <span class="inline-block mt-1 px-1.5 py-0.5 rounded text-[10px] font-bold ${ex.type === 'corporate' ? 'badge-corp' : 'badge-doujin'}">${ex.type === 'corporate' ? '企業' : '社團'}</span>
+            </td>
+            <td class="py-3 px-3 align-top whitespace-nowrap">
+              <div class="flex gap-1 mb-1">${formatDayBadges(ex.days)}</div>
+              <p class="text-[11px] text-muted">${escapeHtml(ex.space)}</p>
+            </td>
+            <td class="py-3 px-3 align-top whitespace-nowrap text-muted">${escapeHtml(ex.category)}</td>
+            <td class="py-3 px-3 align-top">
+              <div class="flex flex-wrap gap-1.5">
+                ${ex.items.slice(0, 6).map(item => `
+                  <button type="button" data-add-item="${escapeHtml(ex.id)}::${escapeHtml(item.id)}" class="px-2 py-1 rounded-lg surface-alt border border-theme text-[11px] hover:opacity-80 flex items-center gap-1" title="點擊加入清單">
+                    <span class="truncate max-w-[160px]">${escapeHtml(item.name)}</span>
+                    <strong class="${isPriced(item.price) ? '' : 'text-amber-500'}" style="${isPriced(item.price) ? 'color: var(--accent);' : ''}">${formatYen(item.price)}</strong>
+                  </button>
+                `).join("")}
+                ${ex.items.length > 6 ? `<span class="text-[11px] text-muted self-center">+${ex.items.length - 6} 項</span>` : ''}
+              </div>
+            </td>
+            <td class="py-3 px-4 align-top text-right whitespace-nowrap">
+              <div class="flex items-center justify-end gap-1.5">
+                <button type="button" data-toggle-fav="${escapeHtml(ex.id)}" class="p-1.5 rounded-lg surface-alt border border-theme" title="收藏">
+                  <i data-lucide="heart" class="w-3.5 h-3.5 ${isFav ? 'fill-rose-500 text-rose-500' : ''}"></i>
+                </button>
+                <button type="button" data-open-detail="${escapeHtml(ex.id)}" class="px-2 py-1.5 rounded-lg surface-alt border border-theme font-semibold">詳情</button>
+                ${ex.sourceUrl ? `<a href="${escapeHtml(ex.sourceUrl)}" target="_blank" rel="noopener noreferrer" class="px-2 py-1.5 rounded-lg btn-accent font-semibold">來源</a>` : ''}
+              </div>
+            </td>
+          </tr>
+        `;
+      }).join("");
+    }
+
+    function render() {
+      updateStats();
+      const list = getFilteredExhibitors();
+      const visibleList = list.slice(0, state.pageLimit);
+      document.getElementById("resultSummary").textContent = `顯示 ${visibleList.length} / ${list.length} 個攤位（共 ${list.reduce((s, e) => s + e.items.length, 0)} 項品項）`;
+
+      const empty = document.getElementById("emptyState");
+      const grid = document.getElementById("gridContainer");
+      const table = document.getElementById("tableContainer");
+      const loadMoreWrap = document.getElementById("loadMoreWrap");
+
+      if (list.length === 0) {
+        empty.classList.remove("hidden");
+        grid.classList.add("hidden");
+        table.classList.add("hidden");
+        loadMoreWrap.classList.add("hidden");
+      } else {
+        empty.classList.add("hidden");
+        if (state.viewMode === "grid") {
+          grid.classList.remove("hidden");
+          table.classList.add("hidden");
+          renderGrid(visibleList);
+        } else {
+          grid.classList.add("hidden");
+          table.classList.remove("hidden");
+          renderTable(visibleList);
+        }
+        if (list.length > visibleList.length) {
+          loadMoreWrap.classList.remove("hidden");
+          document.getElementById("loadMoreBtn").textContent = `再載入 60 筆（剩餘 ${list.length - visibleList.length} 個攤位）`;
+        } else {
+          loadMoreWrap.classList.add("hidden");
+        }
+      }
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function openDetailModal(exhibitorId) {
+      const ex = state.exhibitors.find(e => e.id === exhibitorId);
+      if (!ex) return;
+      state.activeExhibitorId = ex.id;
+
+      document.getElementById("modalTitle").textContent = ex.name;
+      document.getElementById("modalBadges").innerHTML = `
+        <span class="px-2 py-0.5 rounded-full text-[10px] font-bold ${ex.type === 'corporate' ? 'badge-corp' : 'badge-doujin'}">${ex.type === 'corporate' ? '企業攤位' : '同人社團'}</span>
+        ${formatDayBadges(ex.days)}
+        <span class="px-2 py-0.5 rounded-full text-[10px] font-semibold surface-alt border border-theme">${escapeHtml(ex.category)}</span>
+      `;
+
+      const imgSrc = getExhibitorImage(ex);
+      const modalImg = document.getElementById("modalImg");
+      const modalNoImg = document.getElementById("modalNoImg");
+      const zoomBtn = document.getElementById("zoomImgBtn");
+
+      if (imgSrc) {
+        modalImg.src = imgSrc;
+        modalImg.classList.remove("hidden");
+        modalNoImg.classList.add("hidden");
+        zoomBtn.classList.remove("hidden");
+      } else {
+        modalImg.classList.add("hidden");
+        modalNoImg.classList.remove("hidden");
+        zoomBtn.classList.add("hidden");
+      }
+
+      document.getElementById("customImgUrlInput").value = state.customImages[ex.id]?.startsWith("http") ? state.customImages[ex.id] : "";
+
+      const metaLines = [
+        `<p><strong>攤位編號：</strong>${escapeHtml(ex.space)}</p>`,
+        ex.author ? `<p><strong>作者／帳號：</strong>${escapeHtml(ex.author)}</p>` : "",
+        ex.payment ? `<p><strong>付款／備註：</strong>${escapeHtml(ex.payment)}</p>` : "",
+        ex.perk ? `<p><strong>會場特典：</strong>${escapeHtml(ex.perk)}</p>` : ""
+      ].filter(Boolean).join("");
+      document.getElementById("modalMeta").innerHTML = metaLines;
+
+      const galEl = document.getElementById("modalGallery");
+      const gallery = (ex.gallery && ex.gallery.length > 1) ? ex.gallery : [];
+      if (gallery.length > 1) {
+        galEl.classList.remove("hidden");
+        galEl.innerHTML = gallery.map((g, idx) => `
+          <button type="button" data-gallery-url="${escapeHtml(g.url)}" class="shrink-0 group relative rounded-lg overflow-hidden border ${g.url === imgSrc ? 'ring-2 ring-sky-500 border-sky-500' : 'border-theme'} w-16 h-16 surface-alt" title="${escapeHtml(g.source + ': ' + (g.label || ''))}">
+            <img src="${escapeHtml(g.url)}" referrerpolicy="no-referrer" class="w-full h-full object-cover" loading="lazy" />
+            <span class="absolute bottom-0 inset-x-0 bg-black/70 text-white text-[9px] px-1 truncate">${escapeHtml(g.source)}</span>
+          </button>
+        `).join("");
+      } else {
+        galEl.classList.add("hidden");
+        galEl.innerHTML = "";
+      }
+
+      document.getElementById("modalLinks").innerHTML = [
+        ex.sourceUrl ? `<a href="${escapeHtml(ex.sourceUrl)}" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-xl btn-accent text-xs font-semibold flex items-center gap-1">${escapeHtml(ex.sourceLabel || '查看原來源')} <i data-lucide="external-link" class="w-3 h-3"></i></a>` : "",
+        ex.boothUrl ? `<a href="${escapeHtml(ex.boothUrl)}" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-xl surface-alt border border-theme text-xs font-semibold flex items-center gap-1">BOOTH 賣場 <i data-lucide="external-link" class="w-3 h-3"></i></a>` : "",
+        ex.xPostUrl ? `<a href="${escapeHtml(ex.xPostUrl)}" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-xl surface-alt border border-theme text-xs font-semibold flex items-center gap-1">X 告知貼文 <i data-lucide="external-link" class="w-3 h-3"></i></a>` : "",
+        ex.xHandle ? `<a href="https://x.com/${escapeHtml(ex.xHandle)}" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-xl surface-alt border border-theme text-xs font-semibold flex items-center gap-1">@${escapeHtml(ex.xHandle)} <i data-lucide="external-link" class="w-3 h-3"></i></a>` : ""
+      ].join("");
+
+      document.getElementById("modalItemCount").textContent = `共 ${ex.items.length} 項`;
+      document.getElementById("modalItemsList").innerHTML = ex.items.map(item => `
+        <div class="p-3 flex items-center justify-between gap-3">
+          <div class="min-w-0">
+            <div class="flex items-center gap-1.5 flex-wrap">
+              ${item.tag ? `<span class="px-1.5 py-0.5 rounded text-[10px] font-bold surface-alt border border-theme">${escapeHtml(item.tag)}</span>` : ""}
+              <span class="text-xs font-medium">${escapeHtml(item.name)}</span>
+            </div>
+            ${isPriced(item.price)
+              ? `<p class="text-[11px] text-muted mt-0.5">約 NT$ ${Math.round(item.price * state.fxRate).toLocaleString()}</p>`
+              : `<p class="text-[11px] text-amber-500 mt-0.5">原貼文未標明價格</p>`}
+          </div>
+          <div class="flex items-center gap-2 shrink-0">
+            <span class="text-sm font-extrabold tabular-nums ${isPriced(item.price) ? '' : 'text-amber-500'}" style="${isPriced(item.price) ? 'color: var(--accent);' : ''}">${formatYen(item.price)}</span>
+            <button type="button" data-add-item="${escapeHtml(ex.id)}::${escapeHtml(item.id)}" class="px-2.5 py-1.5 rounded-lg btn-accent text-xs font-semibold whitespace-nowrap">+ 清單</button>
+          </div>
+        </div>
+      `).join("");
+
+      document.getElementById("detailModal").classList.remove("hidden");
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function renderCart() {
+      const container = document.getElementById("cartItemsContainer");
+      const entries = Object.entries(state.cart).filter(([, qty]) => qty > 0);
+      if (entries.length === 0) {
+        container.innerHTML = `<div class="text-center py-12 text-muted text-xs">
+          <i data-lucide="shopping-bag" class="w-10 h-10 mx-auto mb-2 opacity-40"></i>
+          清單目前是空的，點擊品項旁的「+」加入！
+        </div>`;
+        document.getElementById("cartTotalJpy").textContent = "¥0";
+        document.getElementById("cartTotalTwd").textContent = "約 NT$ 0";
+        if (window.lucide) lucide.createIcons();
+        return;
+      }
+
+      let total = 0;
+      let hasUnpriced = false;
+      container.innerHTML = entries.map(([key, qty]) => {
+        const [exId, itemId] = key.split("::");
+        const ex = state.exhibitors.find(e => e.id === exId);
+        const item = ex?.items.find(i => i.id === itemId);
+        if (!ex || !item) return "";
+        const priced = isPriced(item.price);
+        if (priced) total += item.price * qty;
+        else hasUnpriced = true;
+        return `
+          <div class="surface-alt border border-theme rounded-xl p-3 space-y-1.5">
+            <div class="flex items-start justify-between gap-2">
+              <div class="min-w-0">
+                <p class="text-[10px] font-bold text-muted truncate">${escapeHtml(ex.name)}・${escapeHtml(ex.space)}</p>
+                <p class="text-xs font-semibold leading-snug">${escapeHtml(item.name)}</p>
+              </div>
+              <button type="button" data-cart-remove="${escapeHtml(key)}" class="text-muted hover:text-rose-500 p-0.5" title="移除">
+                <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>
+              </button>
+            </div>
+            <div class="flex items-center justify-between pt-1">
+              <div class="flex items-center gap-1.5">
+                <button type="button" data-cart-dec="${escapeHtml(key)}" class="w-6 h-6 rounded-md surface border border-theme font-bold text-xs">−</button>
+                <span class="w-6 text-center text-xs font-bold">${qty}</span>
+                <button type="button" data-cart-inc="${escapeHtml(key)}" class="w-6 h-6 rounded-md surface border border-theme font-bold text-xs">+</button>
+              </div>
+              <span class="text-xs font-extrabold tabular-nums ${priced ? '' : 'text-amber-500'}" style="${priced ? 'color: var(--accent);' : ''}">${priced ? formatYen(item.price * qty) : '未公開'}</span>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      document.getElementById("cartTotalJpy").textContent = "¥" + total.toLocaleString("ja-JP") + (hasUnpriced ? " +" : "");
+      document.getElementById("cartTotalTwd").textContent = `約 NT$ ${Math.round(total * state.fxRate).toLocaleString()}${hasUnpriced ? '（不含未公開項目）' : ''}`;
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function copyTextFallback(text) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => showToast("已複製採購清單")).catch(() => legacyCopy(text));
+      } else legacyCopy(text);
+    }
+    function legacyCopy(text) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand("copy"); showToast("已複製採購清單"); } catch (e) {}
+      document.body.removeChild(ta);
+    }
+
+    function resetAllFilters() {
+      state.search = "";
+      state.day = "ALL";
+      state.type = "ALL";
+      state.source = "ALL";
+      state.pageLimit = 60;
+      state.category = "ALL";
+      state.price = "ALL";
+      state.sort = "DEFAULT";
+      state.favOnly = false;
+      state.hasImgOnly = false;
+      document.getElementById("searchInput").value = "";
+      document.getElementById("clearSearchBtn").classList.add("hidden");
+      document.getElementById("categoryFilter").value = "ALL";
+      document.getElementById("priceFilter").value = "ALL";
+      document.getElementById("sortSelect").value = "DEFAULT";
+      syncPills();
+      render();
+    }
+
+    function syncPills() {
+      document.querySelectorAll(".day-pill").forEach(btn => {
+        const active = btn.dataset.day === state.day;
+        btn.classList.toggle("pill-active", active);
+        btn.classList.toggle("pill-inactive", !active);
+      });
+      document.querySelectorAll(".type-pill").forEach(btn => {
+        const active = btn.dataset.type === state.type;
+        btn.classList.toggle("pill-active", active);
+        btn.classList.toggle("pill-inactive", !active);
+      });
+      document.querySelectorAll(".source-pill").forEach(btn => {
+        const active = btn.dataset.source === state.source;
+        btn.classList.toggle("pill-active", active);
+        btn.classList.toggle("pill-inactive", !active);
+      });
+      const favBtn = document.getElementById("favOnlyBtn");
+      favBtn.classList.toggle("pill-active", state.favOnly);
+      favBtn.classList.toggle("pill-inactive", !state.favOnly);
+      const imgBtn = document.getElementById("hasImgOnlyBtn");
+      if (imgBtn) {
+        imgBtn.classList.toggle("pill-active", state.hasImgOnly);
+        imgBtn.classList.toggle("pill-inactive", !state.hasImgOnly);
+      }
+    }
+
+    document.addEventListener("click", (e) => {
+      const addBtn = e.target.closest("[data-add-item]");
+      if (addBtn) { e.stopPropagation(); const [exId, itemId] = addBtn.dataset.addItem.split("::"); addToCart(exId, itemId); return; }
+      const favBtn = e.target.closest("[data-toggle-fav]");
+      if (favBtn) { e.stopPropagation(); toggleFavorite(favBtn.dataset.toggleFav); return; }
+      const detailBtn = e.target.closest("[data-open-detail]");
+      if (detailBtn) { openDetailModal(detailBtn.dataset.openDetail); return; }
+      const themeBtn = e.target.closest("[data-theme-btn]");
+      if (themeBtn) { applyTheme(themeBtn.dataset.themeBtn); return; }
+      const dayBtn = e.target.closest("[data-day]");
+      if (dayBtn) { state.day = dayBtn.dataset.day; syncPills(); render(); return; }
+      const typeBtn = e.target.closest("[data-type]");
+      if (typeBtn) { state.type = typeBtn.dataset.type; state.pageLimit = 60; syncPills(); render(); return; }
+      const srcBtn = e.target.closest("[data-source]");
+      if (srcBtn) { state.source = srcBtn.dataset.source; state.pageLimit = 60; syncPills(); render(); return; }
+      const galBtn = e.target.closest("[data-gallery-url]");
+      if (galBtn) {
+        const modalImg = document.getElementById("modalImg");
+        modalImg.src = galBtn.dataset.galleryUrl;
+        modalImg.classList.remove("hidden");
+        document.getElementById("modalNoImg").classList.add("hidden");
+        document.getElementById("zoomImgBtn").classList.remove("hidden");
+        return;
+      }
+      const incBtn = e.target.closest("[data-cart-inc]");
+      if (incBtn) { const k = incBtn.dataset.cartInc; state.cart[k] = (state.cart[k] || 0) + 1; storage.set("c109_v2_cart", state.cart); updateStats(); renderCart(); return; }
+      const decBtn = e.target.closest("[data-cart-dec]");
+      if (decBtn) { const k = decBtn.dataset.cartDec; if (state.cart[k] > 1) state.cart[k] -= 1; else delete state.cart[k]; storage.set("c109_v2_cart", state.cart); updateStats(); renderCart(); return; }
+      const remBtn = e.target.closest("[data-cart-remove]");
+      if (remBtn) { delete state.cart[remBtn.dataset.cartRemove]; storage.set("c109_v2_cart", state.cart); updateStats(); renderCart(); }
+    });
+
+    document.getElementById("themeSelectMobile").addEventListener("change", (e) => applyTheme(e.target.value));
+    document.getElementById("searchInput").addEventListener("input", (e) => {
+      state.search = e.target.value;
+      document.getElementById("clearSearchBtn").classList.toggle("hidden", !state.search);
+      render();
+    });
+    document.getElementById("clearSearchBtn").addEventListener("click", () => {
+      document.getElementById("searchInput").value = "";
+      state.search = "";
+      document.getElementById("clearSearchBtn").classList.add("hidden");
+      render();
+    });
+    document.getElementById("categoryFilter").addEventListener("change", (e) => { state.category = e.target.value; render(); });
+    document.getElementById("priceFilter").addEventListener("change", (e) => { state.price = e.target.value; render(); });
+    document.getElementById("sortSelect").addEventListener("change", (e) => { state.sort = e.target.value; render(); });
+    document.getElementById("hasImgOnlyBtn").addEventListener("click", () => { state.hasImgOnly = !state.hasImgOnly; syncPills(); render(); });
+    document.getElementById("favOnlyBtn").addEventListener("click", () => { state.favOnly = !state.favOnly; syncPills(); render(); });
+    document.getElementById("resetFiltersBtn").addEventListener("click", resetAllFilters);
+    document.getElementById("emptyResetBtn").addEventListener("click", resetAllFilters);
+    document.getElementById("fxRateInput").addEventListener("input", (e) => {
+      const v = parseFloat(e.target.value);
+      if (v > 0) {
+        state.fxRate = v;
+        storage.set("c109_fx", v);
+        if (!document.getElementById("cartDrawer").classList.contains("hidden")) renderCart();
+        if (state.activeExhibitorId && !document.getElementById("detailModal").classList.contains("hidden")) openDetailModal(state.activeExhibitorId);
+      }
+    });
+
+    document.getElementById("viewGridBtn").addEventListener("click", () => {
+      state.viewMode = "grid";
+      document.getElementById("viewGridBtn").classList.add("pill-active");
+      document.getElementById("viewTableBtn").classList.remove("pill-active");
+      render();
+    });
+    document.getElementById("viewTableBtn").addEventListener("click", () => {
+      state.viewMode = "table";
+      document.getElementById("viewTableBtn").classList.add("pill-active");
+      document.getElementById("viewGridBtn").classList.remove("pill-active");
+      render();
+    });
+
+    document.getElementById("closeDetailBtn").addEventListener("click", () => document.getElementById("detailModal").classList.add("hidden"));
+    document.getElementById("detailModal").addEventListener("click", (e) => { if (e.target.id === "detailModal") e.target.classList.add("hidden"); });
+
+    const setLightboxZoom = (mode) => {
+      const img = document.getElementById("lightboxImg");
+      const scroll = document.getElementById("lightboxScroll");
+      document.querySelectorAll(".zoom-btn").forEach(b => {
+        const active = b.dataset.zoom === mode;
+        b.classList.toggle("bg-sky-600", active);
+        b.classList.toggle("bg-white/15", !active);
+      });
+      if (mode === "fit") {
+        img.className = "max-w-full max-h-full object-contain rounded-lg shadow-2xl";
+        img.style.width = "";
+        scroll.className = "flex-1 overflow-auto flex items-center justify-center p-4";
+      } else {
+        const scale = Number(mode) / 100;
+        const baseW = img.naturalWidth || 1200;
+        img.className = "rounded-lg shadow-2xl";
+        img.style.width = Math.round(baseW * scale) + "px";
+        img.style.maxWidth = "none";
+        img.style.maxHeight = "none";
+        scroll.className = "flex-1 overflow-auto p-4 block";
+      }
+    };
+    const openLightbox = () => {
+      const src = document.getElementById("modalImg").src;
+      if (!src) return;
+      const img = document.getElementById("lightboxImg");
+      const resEl = document.getElementById("lightboxRes");
+      document.getElementById("lightboxRawLink").href = src;
+      resEl.textContent = "載入原圖中…";
+      img.onload = () => {
+        resEl.textContent = `原始解析度 ${img.naturalWidth} × ${img.naturalHeight} px`;
+      };
+      img.src = src;
+      setLightboxZoom("fit");
+      document.getElementById("lightbox").classList.remove("hidden");
+      if (window.lucide) lucide.createIcons();
+    };
+    document.getElementById("modalImg").addEventListener("click", openLightbox);
+    document.getElementById("zoomImgBtn").addEventListener("click", openLightbox);
+    document.getElementById("closeLightboxBtn").addEventListener("click", () => document.getElementById("lightbox").classList.add("hidden"));
+    document.querySelectorAll(".zoom-btn").forEach(btn => {
+      btn.addEventListener("click", (e) => { e.stopPropagation(); setLightboxZoom(btn.dataset.zoom); });
+    });
+    document.getElementById("lightboxScroll").addEventListener("click", (e) => {
+      if (e.target.id === "lightboxScroll") document.getElementById("lightbox").classList.add("hidden");
+    });
+
+    document.getElementById("applyImgUrlBtn").addEventListener("click", () => {
+      const url = document.getElementById("customImgUrlInput").value.trim();
+      if (!url || !state.activeExhibitorId) return;
+      state.customImages[state.activeExhibitorId] = url;
+      storage.set("c109_v2_images", state.customImages);
+      openDetailModal(state.activeExhibitorId);
+      render();
+      showToast("已匯入原社團宣傳圖");
+    });
+
+    document.getElementById("customImgFileInput").addEventListener("change", (e) => {
+      const file = e.target.files?.[0];
+      if (!file || !state.activeExhibitorId) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        state.customImages[state.activeExhibitorId] = reader.result;
+        storage.set("c109_v2_images", state.customImages);
+        openDetailModal(state.activeExhibitorId);
+        render();
+        showToast("已上傳原社團宣傳圖");
+      };
+      reader.readAsDataURL(file);
+    });
+
+    document.getElementById("resetImgBtn").addEventListener("click", () => {
+      if (!state.activeExhibitorId) return;
+      delete state.customImages[state.activeExhibitorId];
+      storage.set("c109_v2_images", state.customImages);
+      openDetailModal(state.activeExhibitorId);
+      render();
+      showToast("已清除匯入圖片");
+    });
+
+    document.getElementById("openCartBtn").addEventListener("click", () => { renderCart(); document.getElementById("cartDrawer").classList.remove("hidden"); });
+    document.getElementById("closeCartBtn").addEventListener("click", () => document.getElementById("cartDrawer").classList.add("hidden"));
+    document.getElementById("cartDrawer").addEventListener("click", (e) => { if (e.target.id === "cartDrawer") e.target.classList.add("hidden"); });
+    document.getElementById("clearCartBtn").addEventListener("click", () => {
+      state.cart = {};
+      storage.set("c109_v2_cart", state.cart);
+      updateStats();
+      renderCart();
+      showToast("已清空採購清單");
+    });
+
+    document.getElementById("copyCartBtn").addEventListener("click", () => {
+      const lines = ["【C109 採購清單】"];
+      let total = 0;
+      let hasUnpriced = false;
+      Object.entries(state.cart).forEach(([k, qty]) => {
+        const [exId, itemId] = k.split("::");
+        const ex = state.exhibitors.find(e => e.id === exId);
+        const item = ex?.items.find(i => i.id === itemId);
+        if (ex && item && qty > 0) {
+          if (isPriced(item.price)) {
+            total += item.price * qty;
+            lines.push(`- [${ex.space}] ${ex.name}｜${item.name} ×${qty} = ${formatYen(item.price * qty)}`);
+          } else {
+            hasUnpriced = true;
+            lines.push(`- [${ex.space}] ${ex.name}｜${item.name} ×${qty} = 未公開`);
+          }
+        }
+      });
+      lines.push(`已公開價格小計：¥${total.toLocaleString("ja-JP")}（約 NT$ ${Math.round(total * state.fxRate).toLocaleString()}）${hasUnpriced ? '（另有未公開價格項目）' : ''}`);
+      copyTextFallback(lines.join("\n"));
+    });
+
+    document.getElementById("exportCartJsonBtn").addEventListener("click", () => {
+      const data = Object.entries(state.cart).map(([k, qty]) => {
+        const [exId, itemId] = k.split("::");
+        const ex = state.exhibitors.find(e => e.id === exId);
+        const item = ex?.items.find(i => i.id === itemId);
+        return ex && item ? { exhibitor: ex.name, space: ex.space, item: item.name, price: isPriced(item.price) ? item.price : "未公開", qty } : null;
+      }).filter(Boolean);
+      const blob = new Blob([JSON.stringify(data, null, 2)], { type: "application/json" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = "c109_shopping_list.json";
+      a.click();
+      URL.revokeObjectURL(a.href);
+      showToast("已匯出 JSON");
+    });
+
+    document.getElementById("openAddBtn").addEventListener("click", () => document.getElementById("addModal").classList.remove("hidden"));
+    document.getElementById("closeAddBtn").addEventListener("click", () => document.getElementById("addModal").classList.add("hidden"));
+    document.getElementById("cancelAddBtn").addEventListener("click", () => document.getElementById("addModal").classList.add("hidden"));
+    document.getElementById("addModal").addEventListener("click", (e) => { if (e.target.id === "addModal") e.target.classList.add("hidden"); });
+
+    document.getElementById("addCircleForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const fd = new FormData(e.target);
+      const days = String(fd.get("days")).split(",").map(Number);
+      const itemsRaw = String(fd.get("itemsRaw")).split(/\n+/).map(line => line.trim()).filter(Boolean);
+      const id = "custom-" + Date.now();
+      const items = itemsRaw.map((line, idx) => {
+        const [n, p] = line.split("|").map(s => s.trim());
+        const num = Number(String(p || "").replace(/[^\d]/g, ""));
+        return { id: `i${idx}`, name: n || line, price: num > 0 ? num : null, tag: "自訂" };
+      });
+      const promoUrl = String(fd.get("promoUrl") || "").trim();
+      const authorRaw = String(fd.get("author") || "").trim();
+      const newEx = {
+        id,
+        name: String(fd.get("name")).trim(),
+        author: authorRaw,
+        type: String(fd.get("type")),
+        days,
+        space: String(fd.get("space")).trim(),
+        hall: "自訂",
+        category: String(fd.get("category")),
+        image: null,
+        payment: "使用者自訂資料",
+        perk: "",
+        sourceUrl: String(fd.get("sourceUrl") || "").trim(),
+        sourceLabel: "原告知連結",
+        xHandle: authorRaw.startsWith("@") ? authorRaw.slice(1) : "",
+        items
+      };
+      const customs = storage.get("c109_v2_custom", []);
+      customs.push(newEx);
+      storage.set("c109_v2_custom", customs);
+      if (promoUrl) {
+        state.customImages[id] = promoUrl;
+        storage.set("c109_v2_images", state.customImages);
+      }
+      state.exhibitors.push(newEx);
+      e.target.reset();
+      document.getElementById("addModal").classList.add("hidden");
+      render();
+      showToast(`已新增社團：${newEx.name}`);
+    });
+
+    document.getElementById("loadMoreBtn").addEventListener("click", () => { state.pageLimit += 60; render(); });
+    document.getElementById("showAllBtn").addEventListener("click", () => { state.pageLimit = 99999; render(); });
+
+    document.getElementById("shareCartLinkBtn").addEventListener("click", () => {
+      const entries = Object.entries(state.cart).filter(([, q]) => q > 0);
+      if (entries.length === 0) { showToast("清單目前是空的"); return; }
+      const encoded = btoa(unescape(encodeURIComponent(JSON.stringify(state.cart))));
+      const shareUrl = location.origin + location.pathname + "#list=" + encoded;
+      copyTextFallback(shareUrl);
+      showToast("已複製採購清單分享連結！");
+    });
+
+    if (location.hash.startsWith("#list=")) {
+      try {
+        const imported = JSON.parse(decodeURIComponent(escape(atob(location.hash.slice(6)))));
+        if (imported && typeof imported === "object") {
+          state.cart = { ...state.cart, ...imported };
+          storage.set("c109_v2_cart", state.cart);
+          setTimeout(() => showToast("已匯入朋友分享的採購清單！"), 400);
+        }
+      } catch (e) {}
+    }
+
+    if (window.CATALOG_META?.lastUpdated) {
+      const d = new Date(window.CATALOG_META.lastUpdated);
+      document.getElementById("lastUpdatedBadge").textContent = "更新於 " + d.toLocaleString("zh-TW", { hour12: false, month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit" });
+    }
+
+    applyTheme(state.theme);
+    document.getElementById("fxRateInput").value = state.fxRate;
+    render();
+  </script>
+</body>
+</html>
