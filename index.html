@@ -648,6 +648,34 @@
       return state.customImages[ex.id] || ex.image || null;
     }
 
+    function getCardThumbUrl(url) {
+      if (!url) return null;
+      if (url.startsWith("data:")) return url;
+      if (url.includes("booth.pximg.net/") && !url.includes("/c/") && /\/i\/\d+\//.test(url)) {
+        return url.replace("https://booth.pximg.net/", "https://booth.pximg.net/c/300x300_a2_g5/");
+      }
+      if (url.includes("pbs.twimg.com/media/")) {
+        return url.replace(/([?&])name=orig\b/, "$1name=small");
+      }
+      return url;
+    }
+
+    window.handleCardImgError = function(img, rawUrl) {
+      if (!img.dataset.retried && rawUrl && img.src !== rawUrl) {
+        img.dataset.retried = "1";
+        img.src = rawUrl;
+        return;
+      }
+      img.classList.add("hidden");
+      const wrap = img.parentElement;
+      if (wrap && !wrap.querySelector(".img-fallback-msg")) {
+        const div = document.createElement("div");
+        div.className = "img-fallback-msg w-full h-full flex flex-col items-center justify-center text-muted text-[11px] px-3 text-center";
+        div.textContent = "圖片暫時無法載入（點擊查看詳情／原來源）";
+        wrap.insertBefore(div, img);
+      }
+    };
+
     function showToast(msg) {
       const t = document.getElementById("toast");
       t.textContent = msg;
@@ -756,6 +784,7 @@
       container.innerHTML = list.map(ex => {
         const isFav = state.favorites.has(ex.id);
         const imgUrl = getExhibitorImage(ex);
+        const thumbUrl = getCardThumbUrl(imgUrl);
         const previewItems = ex.items.slice(0, 4);
         const remain = ex.items.length - previewItems.length;
 
@@ -764,7 +793,7 @@
             <!-- Promo Image Slot (strictly NO AI generated images) -->
             ${imgUrl ? `
               <div class="relative h-40 surface-alt overflow-hidden cursor-pointer" data-open-detail="${escapeHtml(ex.id)}">
-                <img src="${escapeHtml(imgUrl)}" referrerpolicy="no-referrer" alt="${escapeHtml(ex.name)}" class="w-full h-full object-cover bg-slate-100 dark:bg-slate-800" loading="lazy" />
+                <img src="${escapeHtml(thumbUrl)}" referrerpolicy="no-referrer" alt="${escapeHtml(ex.name)}" class="w-full h-full object-cover bg-slate-100 dark:bg-slate-800" loading="lazy" onerror="handleCardImgError(this, '${escapeHtml(imgUrl)}')" />
                 <div class="absolute top-2 left-2 flex items-center gap-1 flex-wrap"><span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-emerald-600/90 text-white">${state.customImages[ex.id] ? "已匯入原圖" : "原宣傳圖"}</span><span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-slate-900/75 text-white">${escapeHtml(ex.space)}</span></div>
                 <button type="button" data-toggle-fav="${escapeHtml(ex.id)}" class="absolute top-2 right-2 w-7 h-7 rounded-full flex items-center justify-center bg-black/50 text-white">
                   <i data-lucide="heart" class="w-3.5 h-3.5 ${isFav ? 'fill-rose-500 text-rose-500' : ''}"></i>
