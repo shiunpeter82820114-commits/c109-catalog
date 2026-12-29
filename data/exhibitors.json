@@ -1,9 +1,9 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-28T15:00:49.755Z",
-    "totalExhibitors": 1645,
-    "totalItems": 5383,
-    "withImages": 1613
+    "lastUpdated": "2026-12-29T01:21:52.265Z",
+    "totalExhibitors": 1674,
+    "totalItems": 5505,
+    "withImages": 1641
   },
   "exhibitors": [
     {
@@ -2788,6 +2788,12 @@
           "name": "クリスタルカレンダー2027（本体セット/カ...（年曆）",
           "price": 2970,
           "tag": "套組"
+        },
+        {
+          "id": "b-9259853",
+          "name": "クリスタルカレンダー2027（本体セット/カ...（年曆）",
+          "price": 2970,
+          "tag": "BOOTH"
         },
         {
           "id": "b-9259853",
@@ -24347,6 +24353,18 @@
           "name": "【キーホルダー】LEDが光るキーホルダー（ス...（吊飾）",
           "price": 2970,
           "tag": "BOOTH"
+        },
+        {
+          "id": "b-6288373",
+          "name": "ゲーミングタグ・新刊セット（あります/完売/...（套組）",
+          "price": 2750,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-5340323",
+          "name": "【キーホルダー】LEDが光るキーホルダー（ス...（吊飾）",
+          "price": 2970,
+          "tag": "BOOTH"
         }
       ],
       "gallery": [
@@ -26125,6 +26143,12 @@
           "name": "桃源蜃夢画箋　中華風文学&イラスト合同誌（委...（漫畫）",
           "price": 2200,
           "tag": "BOOTH"
+        },
+        {
+          "id": "b-9310311",
+          "name": "桃源蜃夢画箋　中華風文学&イラスト合同誌（委...（漫畫）",
+          "price": 2200,
+          "tag": "BOOTH"
         }
       ]
     },
@@ -26748,6 +26772,12 @@
           "name": "【予約終了】特典付き新刊セット（新刊・アクリ...（套組）",
           "price": 2500,
           "tag": "BOOTH"
+        },
+        {
+          "id": "b-9222178",
+          "name": "【予約終了】特典付き新刊セット（新刊・アクリ...（套組）",
+          "price": 2500,
+          "tag": "BOOTH"
         }
       ]
     },
@@ -26978,6 +27008,12 @@
           "name": "【C109】スズカさん 抱き枕カバー（お伽話...（抱枕套）",
           "price": 13000,
           "tag": "抱枕套"
+        },
+        {
+          "id": "b-9372184",
+          "name": "【C109】スズカさん 抱き枕カバー（お伽話...（抱枕套）",
+          "price": 13000,
+          "tag": "BOOTH"
         },
         {
           "id": "b-9372184",
@@ -30433,6 +30469,12 @@
           "name": "The Daphne｜書籍版《print e...",
           "price": 2800,
           "tag": "BOOTH"
+        },
+        {
+          "id": "b-9272138",
+          "name": "The Daphne｜データ版《Digita...",
+          "price": 2300,
+          "tag": "BOOTH"
         }
       ]
     },
@@ -33826,6 +33868,12 @@
           "name": "【事前予約】C109新刊レミエール写真集『F...（寫真集）",
           "price": 2000,
           "tag": "新刊"
+        },
+        {
+          "id": "b-9174912",
+          "name": "【事前予約】C109新刊セット（新刊＋アクス...（套組）",
+          "price": 4000,
+          "tag": "BOOTH"
         },
         {
           "id": "b-9174912",
@@ -39980,6 +40028,12 @@
           "name": "【C109】天野ロゼ 流砂アクリルブロック（...（壓克力板）",
           "price": 2000,
           "tag": "BOOTH"
+        },
+        {
+          "id": "b-9401181",
+          "name": "【C109】天野ロゼ 流砂アクリルブロック（...（壓克力板）",
+          "price": 2000,
+          "tag": "BOOTH"
         }
       ]
     },
@@ -42373,6 +42427,12 @@
           "name": "「一般の人にも知られているゲーム音楽」（GA...（音樂CD）",
           "price": 800,
           "tag": "BOOTH"
+        },
+        {
+          "id": "b-9503542",
+          "name": "「一般の人にも知られているゲーム音楽」（GA...（音樂CD）",
+          "price": 800,
+          "tag": "BOOTH"
         }
       ]
     },
@@ -43348,6 +43408,12 @@
           "name": "Arknights　ビッグアクリルスタンド（...（立牌）",
           "price": 2200,
           "tag": "BOOTH"
+        },
+        {
+          "id": "b-9341102",
+          "name": "Arknights　ビッグアクリルスタンド（...（立牌）",
+          "price": 2200,
+          "tag": "BOOTH"
         }
       ]
     },
@@ -43722,6 +43788,30 @@
         {
           "id": "b-9467979",
           "name": "オーロラアクリルキーホルダー  黄泉（崩壊ス...（吊飾）",
+          "price": 1300,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-9467941",
+          "name": "オーロラアクリルキーホルダー  銀狼（崩壊ス...（吊飾）",
+          "price": 1300,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-9465159",
+          "name": "オーロラアクリルキーホルダー  ロビン（崩壊...（吊飾）",
+          "price": 1300,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-9467979",
+          "name": "オーロラアクリルキーホルダー  黄泉（崩壊ス...（吊飾）",
+          "price": 1300,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-9467989",
+          "name": "オーロラアクリルキーホルダー  長夜月（崩壊...（吊飾）",
           "price": 1300,
           "tag": "BOOTH"
         }
@@ -45784,6 +45874,12 @@
           "id": "b-9420693",
           "name": "原神シール3枚入り　4/6/8cmの3サイズ （貼紙）",
           "price": 500,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-9420766",
+          "name": "【C109】原神チェキ風カード（デジタル箔入...（明信片／拍立得）",
+          "price": 400,
           "tag": "BOOTH"
         },
         {
@@ -57356,6 +57452,18 @@
           "name": "【非公式】ぶいすぽっ！アクリルスタンド（蝶屋...（立牌）",
           "price": 1400,
           "tag": "BOOTH"
+        },
+        {
+          "id": "b-8750341",
+          "name": "【非公式】トリッカル・グリッターステッカー（...（貼紙）",
+          "price": 250,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-8280553",
+          "name": "【非公式】ぶいすぽっ！アクリルスタンド（蝶屋...（立牌）",
+          "price": 1400,
+          "tag": "BOOTH"
         }
       ]
     },
@@ -58570,6 +58678,12 @@
       "sourceLabel": "BOOTH C109",
       "xHandle": "",
       "items": [
+        {
+          "id": "b-9451608",
+          "name": "【C109】猫汰つなパンク衣装アクスタ（チェ...（立牌）",
+          "price": 2250,
+          "tag": "BOOTH"
+        },
         {
           "id": "b-9451608",
           "name": "【C109】猫汰つなパンク衣装アクスタ（チェ...（立牌）",
@@ -59932,6 +60046,48 @@
           "name": "非公式・崩壊：スターレイルステッカー（キャス...（貼紙）",
           "price": 350,
           "tag": "BOOTH"
+        },
+        {
+          "id": "b-4795706",
+          "name": "非公式・原神イメージダイスキーホルダー（アル...（吊飾）",
+          "price": 400,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-2543694",
+          "name": "ツイステイメージダイスキーホルダー（ポムフィ...（吊飾）",
+          "price": 460,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-3283539",
+          "name": "ツイステイメージダイスキーホルダー（ディアソ...（吊飾）",
+          "price": 460,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-6479609",
+          "name": "非公式・崩壊：スターレイルアクリルスタンド（...（立牌）",
+          "price": 1500,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-5834281",
+          "name": "非公式・原神イメージダイスキーホルダー（草キ...（吊飾）",
+          "price": 400,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-8285561",
+          "name": "非公式・原神アクリルスタンド（コロンビーナ・...（立牌）",
+          "price": 800,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-6853007",
+          "name": "非公式・崩壊：スターレイルステッカー（キャス...（貼紙）",
+          "price": 350,
+          "tag": "BOOTH"
         }
       ]
     },
@@ -60813,6 +60969,30 @@
           "id": "b-9415820",
           "name": "【C109】おかゆオーロラアクリルキーホルダ...",
           "price": 700,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-8637841",
+          "name": "猫又おかゆアクリルスタンド（水着ひざ立ち/床...（立牌）",
+          "price": 1850,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-9320928",
+          "name": "【C109新作】大神ミオアクリルスタンド（テ...（立牌）",
+          "price": 1850,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-9415789",
+          "name": "【C109】猫又おかゆアクリルスタンド（制服...（立牌）",
+          "price": 1850,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-9320866",
+          "name": "【C109】猫又おかゆアクリルスタンド（水着...（立牌）",
+          "price": 1850,
           "tag": "BOOTH"
         },
         {
@@ -66627,6 +66807,18 @@
           "name": "【非公式】戌亥とこキャップステッカー（屋外対...（貼紙）",
           "price": 600,
           "tag": "BOOTH"
+        },
+        {
+          "id": "b-9396051",
+          "name": "【非公式】ガレージ輪堂イメージステッカー（屋...（貼紙）",
+          "price": 500,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-9396084",
+          "name": "【非公式】戌亥とこキャップステッカー（屋外対...（貼紙）",
+          "price": 600,
+          "tag": "BOOTH"
         }
       ]
     },
@@ -67017,6 +67209,18 @@
           "name": "🆕小説modulation総集編エヴァ二次創作小説（小說）",
           "price": 1500,
           "tag": "BOOTH"
+        },
+        {
+          "id": "b-9554343",
+          "name": "色紙真希波マリA（色紙）",
+          "price": 7110,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-9554285",
+          "name": "色紙アスカA （色紙）",
+          "price": 6110,
+          "tag": "BOOTH"
         }
       ]
     },
@@ -67152,6 +67356,12 @@
           "id": "b-9451516",
           "name": "【単品】C109♡ランダムチェキ（明信片／拍立得）",
           "price": 1650,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-9451421",
+          "name": "【C109新刊】Dreaming...（NI...（新刊）",
+          "price": 2200,
           "tag": "BOOTH"
         },
         {
@@ -67602,6 +67812,12 @@
           "name": "【C109新刊】Colorful Days（...（新刊）",
           "price": 1650,
           "tag": "BOOTH"
+        },
+        {
+          "id": "b-9345519",
+          "name": "【C109新刊】Colorful Days（...（新刊）",
+          "price": 1650,
+          "tag": "BOOTH"
         }
       ]
     },
@@ -67853,6 +68069,18 @@
           "id": "b-9485767",
           "name": "【C109】「ARCHIVE -VTuber...",
           "price": 1200,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-9485862",
+          "name": "【C109】「ARCHIVE」新刊セット（フ...（套組）",
+          "price": 1710,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-9486162",
+          "name": "【C109】「ARCHIVE」新刊セット（お...（套組）",
+          "price": 1710,
           "tag": "BOOTH"
         },
         {
@@ -72851,6 +73079,12 @@
           "name": "沖田総司 コスプレ写真集 浅葱色の剣士 弐（...（寫真集）",
           "price": 500,
           "tag": "BOOTH"
+        },
+        {
+          "id": "b-9514427",
+          "name": "沖田総司 コスプレ写真集 浅葱色の剣士 弐（...（寫真集）",
+          "price": 500,
+          "tag": "BOOTH"
         }
       ]
     },
@@ -73488,6 +73722,12 @@
       "sourceLabel": "BOOTH C109",
       "xHandle": "",
       "items": [
+        {
+          "id": "b-9426705",
+          "name": "【事前予約】C109配布　コスプレ写真集（D...（寫真集）",
+          "price": 2000,
+          "tag": "BOOTH"
+        },
         {
           "id": "b-9426705",
           "name": "【事前予約】C109配布　コスプレ写真集（D...（寫真集）",
@@ -79075,6 +79315,12 @@
           "name": "旅人！ここにあるぞ アクキー （吊飾）",
           "price": 900,
           "tag": "BOOTH"
+        },
+        {
+          "id": "b-9553975",
+          "name": "ゆらゆらビーツちゃんアクキー （吊飾）",
+          "price": 1200,
+          "tag": "BOOTH"
         }
       ]
     },
@@ -82042,6 +82288,12 @@
           "name": "【C109新刊】運命の女の子（FGOマシュコ...（新刊）",
           "price": 2000,
           "tag": "BOOTH"
+        },
+        {
+          "id": "b-9540259",
+          "name": "【C109新刊】運命の女の子（FGOマシュコ...（新刊）",
+          "price": 2000,
+          "tag": "BOOTH"
         }
       ]
     },
@@ -83422,6 +83674,30 @@
           "name": "たんプレイマット【C109】（桌墊）",
           "price": 3900,
           "tag": "BOOTH"
+        },
+        {
+          "id": "b-9535071",
+          "name": "水着モルガンプレイマット【C109】（桌墊）",
+          "price": 3900,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-9535087",
+          "name": "スカディBプレイマット【C109】（桌墊）",
+          "price": 3900,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-9534988",
+          "name": "終わりのエリザスリーブ【C109】（卡套）",
+          "price": 1500,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-9535081",
+          "name": "スカディAプレイマット【C109】（桌墊）",
+          "price": 3900,
+          "tag": "BOOTH"
         }
       ]
     },
@@ -84006,6 +84282,132 @@
           "name": "【新作プレイマット】地雷ケイ（桌墊）",
           "price": 3600,
           "tag": "BOOTH"
+        },
+        {
+          "id": "b-9517000",
+          "name": "【新作カードスリーブ】テックリオセット【スリ...（卡套）",
+          "price": 3000,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-9517014",
+          "name": "【新作カードスリーブ】レミエールセット【スリ...（卡套）",
+          "price": 3000,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-9516997",
+          "name": "【新作カードスリーブ】地雷ケイセット【スリー...（卡套）",
+          "price": 3000,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-9517006",
+          "name": "【新作カードスリーブ】ギルベルタセット【スリ...（卡套）",
+          "price": 3000,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-9517004",
+          "name": "【新作カードスリーブ】リーノセット【スリーブ...（卡套）",
+          "price": 3000,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-9516947",
+          "name": "【新作プレイマット】バニー大鳳A（桌墊）",
+          "price": 3600,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-9517010",
+          "name": "【新作カードスリーブ】アナスターシャセット【...（卡套）",
+          "price": 3000,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-9517054",
+          "name": "ミッドナイト袋",
+          "price": 5500,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-9517021",
+          "name": "パチンコパチスロ袋",
+          "price": 5500,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-9516979",
+          "name": "【新作カードスリーブ】るるかセット【スリーブ...（卡套）",
+          "price": 3000,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-9516914",
+          "name": "【新作プレイマット】レミエール（桌墊）",
+          "price": 3600,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-9516975",
+          "name": "【新作カードスリーブ】ヴェスナ【単品】（卡套）",
+          "price": 1500,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-9516911",
+          "name": "【新作プレイマット】ドラキナ（桌墊）",
+          "price": 3600,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-9516888",
+          "name": "【新作プレイマット】キュアエクレールB（桌墊）",
+          "price": 3600,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-9517042",
+          "name": "シンフォギア袋",
+          "price": 5500,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-9517044",
+          "name": "ホロ袋",
+          "price": 5500,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-9516903",
+          "name": "【新作プレイマット】るるかA（桌墊）",
+          "price": 3600,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-9516900",
+          "name": "【新作プレイマット】るるかB（桌墊）",
+          "price": 3600,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-9517052",
+          "name": "YGO袋",
+          "price": 5500,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-9516886",
+          "name": "【新作プレイマット】テックリオ（桌墊）",
+          "price": 3600,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-9516909",
+          "name": "【新作プレイマット】オデット＆ヴォジャニーツ（桌墊）",
+          "price": 3600,
+          "tag": "BOOTH"
         }
       ]
     },
@@ -84350,6 +84752,12 @@
           "name": "唐津車両センター103系形式写真集（寫真集）",
           "price": 2000,
           "tag": "BOOTH"
+        },
+        {
+          "id": "b-9550598",
+          "name": "金剛山電気鉄道の廃線跡散策に鉄原へ行った話",
+          "price": 1000,
+          "tag": "BOOTH"
         }
       ]
     },
@@ -84470,6 +84878,12 @@
           "id": "b-9547162",
           "name": "笑顔の天才（C109新刊）",
           "price": 1100,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-9547033",
+          "name": "ようよし小説合同【追憶のアクアリウム】（C1...（小說）",
+          "price": 2200,
           "tag": "BOOTH"
         },
         {
@@ -84894,6 +85308,12 @@
           "id": "b-9550917",
           "name": "【DL版】漫画アシのABC～2026年冬～（漫畫）",
           "price": 220,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-9552292",
+          "name": "【DL版】ちょっとお得な お正月特別品「漫画...（漫畫）",
+          "price": 1000,
           "tag": "BOOTH"
         }
       ]
@@ -85570,6 +85990,18 @@
           "name": "NEW🌟C109新刊（新刊）",
           "price": 1100,
           "tag": "BOOTH"
+        },
+        {
+          "id": "b-9550786",
+          "name": "NEW🌟C109新刊セット（套組）",
+          "price": 3200,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-9550749",
+          "name": "NEW🌟HAPPY BIRTHDAY DEA...",
+          "price": 1100,
+          "tag": "BOOTH"
         }
       ]
     },
@@ -85826,6 +86258,12 @@
           "name": "開拓者コスプレ写真集『POP！POP！STE...（寫真集）",
           "price": 2200,
           "tag": "BOOTH"
+        },
+        {
+          "id": "b-9552435",
+          "name": "【C109新刊】全部セット（アクスタ2種）『...（立牌）",
+          "price": 7500,
+          "tag": "BOOTH"
         }
       ]
     },
@@ -86011,6 +86449,1235 @@
           "id": "b-9546400",
           "name": "ポストカード＆ペーパーset（明信片／拍立得）",
           "price": 100,
+          "tag": "BOOTH"
+        }
+      ]
+    },
+    {
+      "id": "booth-chillypolka",
+      "name": "chillypolka_BOOTH",
+      "author": "@chillypolka",
+      "type": "doujin",
+      "days": [
+        1,
+        2,
+        3
+      ],
+      "space": "BOOTH / C109",
+      "hall": "BOOTH",
+      "category": "插畫・寫真",
+      "image": "https://booth.pximg.net/739476ac-3388-487c-ab79-93fd302255c7/i/9526074/2a488210-2ed8-4c97-bc1a-5dae2ae9423c_base_resized.jpg",
+      "gallery": [
+        {
+          "url": "https://booth.pximg.net/739476ac-3388-487c-ab79-93fd302255c7/i/9526074/2a488210-2ed8-4c97-bc1a-5dae2ae9423c_base_resized.jpg",
+          "source": "BOOTH",
+          "label": "C109合わせ　新刊セット"
+        }
+      ],
+      "payment": "BOOTH 線上販售／C109 頒布物",
+      "perk": "",
+      "sourceUrl": "https://chillypolka.booth.pm/",
+      "sourceLabel": "BOOTH C109",
+      "xHandle": "",
+      "items": [
+        {
+          "id": "b-9526074",
+          "name": "C109合わせ　新刊セット（套組）",
+          "price": 1800,
+          "tag": "BOOTH"
+        }
+      ]
+    },
+    {
+      "id": "booth-mikeou",
+      "name": "mikeou",
+      "author": "@mikeou",
+      "type": "doujin",
+      "days": [
+        1,
+        2,
+        3
+      ],
+      "space": "BOOTH / C109",
+      "hall": "BOOTH",
+      "category": "插畫・寫真",
+      "image": "https://booth.pximg.net/6d5d581a-cb8d-43ae-8c88-ef2e1a638f30/i/9257403/ba022ff5-12ae-47eb-84fa-3ff0c2d8e885_base_resized.jpg",
+      "gallery": [
+        {
+          "url": "https://booth.pximg.net/6d5d581a-cb8d-43ae-8c88-ef2e1a638f30/i/9257403/ba022ff5-12ae-47eb-84fa-3ff0c2d8e885_base_resized.jpg",
+          "source": "BOOTH",
+          "label": "冬コミ新刊セット"
+        }
+      ],
+      "payment": "BOOTH 線上販售／C109 頒布物",
+      "perk": "",
+      "sourceUrl": "https://mikeou.booth.pm/",
+      "sourceLabel": "BOOTH C109",
+      "xHandle": "",
+      "items": [
+        {
+          "id": "b-9257403",
+          "name": "冬コミ新刊セット（套組）",
+          "price": 3200,
+          "tag": "BOOTH"
+        }
+      ]
+    },
+    {
+      "id": "booth-negi-factory",
+      "name": "ねぎ工房",
+      "author": "@negi-factory",
+      "type": "doujin",
+      "days": [
+        1,
+        2,
+        3
+      ],
+      "space": "BOOTH / C109",
+      "hall": "BOOTH",
+      "category": "插畫・寫真",
+      "image": "https://booth.pximg.net/d5b682cc-5b5c-4a99-abee-8b6c4c17cee3/i/4446108/ff8614a7-4b6a-4516-bf36-0f74c0cbbee9_base_resized.jpg",
+      "gallery": [
+        {
+          "url": "https://booth.pximg.net/d5b682cc-5b5c-4a99-abee-8b6c4c17cee3/i/4446108/ff8614a7-4b6a-4516-bf36-0f74c0cbbee9_base_resized.jpg",
+          "source": "BOOTH",
+          "label": "統率者用ライフカウンター4個セット　※発送3月末"
+        },
+        {
+          "url": "https://booth.pximg.net/d5b682cc-5b5c-4a99-abee-8b6c4c17cee3/i/2638084/f4e6a620-4478-4803-b024-eb2dd69786c5_base_resized.jpg",
+          "source": "BOOTH",
+          "label": "カチカチライフカウンター（木製）2個セット "
+        },
+        {
+          "url": "https://booth.pximg.net/d5b682cc-5b5c-4a99-abee-8b6c4c17cee3/i/5379429/d5544dfb-dde2-4e05-96ef-bb6c579679aa_base_resized.jpg",
+          "source": "BOOTH",
+          "label": "ダイスケース 賽封（サイフ）"
+        },
+        {
+          "url": "https://booth.pximg.net/d5b682cc-5b5c-4a99-abee-8b6c4c17cee3/i/5991688/ee31990a-779a-421c-b762-ff5ab021d73c_base_resized.jpg",
+          "source": "BOOTH",
+          "label": "ダイスケース 賽封（サイフ）ペン型"
+        },
+        {
+          "url": "https://booth.pximg.net/d5b682cc-5b5c-4a99-abee-8b6c4c17cee3/i/2638104/91d066c1-1670-4151-a0d9-10ce9b356603_base_resized.jpg",
+          "source": "BOOTH",
+          "label": "面晶体（三角形）カチカチライフカウンター"
+        },
+        {
+          "url": "https://booth.pximg.net/d5b682cc-5b5c-4a99-abee-8b6c4c17cee3/i/9550467/b794965c-5edf-4aab-a830-0ca1565f4886_base_resized.jpg",
+          "source": "BOOTH",
+          "label": "コマンダー用3in1デッキケース※発送3月末"
+        }
+      ],
+      "payment": "BOOTH 線上販售／C109 頒布物",
+      "perk": "",
+      "sourceUrl": "https://negi-factory.booth.pm/",
+      "sourceLabel": "BOOTH C109",
+      "xHandle": "",
+      "items": [
+        {
+          "id": "b-4446108",
+          "name": "統率者用ライフカウンター4個セット　※発送3月末（套組）",
+          "price": 20000,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-2638084",
+          "name": "カチカチライフカウンター（木製）2個セット （套組）",
+          "price": 5000,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-5379429",
+          "name": "ダイスケース 賽封（サイフ）",
+          "price": 1500,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-5991688",
+          "name": "ダイスケース 賽封（サイフ）ペン型",
+          "price": 1000,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-2638104",
+          "name": "面晶体（三角形）カチカチライフカウンター",
+          "price": 3000,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-9550467",
+          "name": "コマンダー用3in1デッキケース※発送3月末",
+          "price": 9000,
+          "tag": "BOOTH"
+        }
+      ]
+    },
+    {
+      "id": "booth-denkiyohou",
+      "name": "電気予報（鷹館）",
+      "author": "@denkiyohou",
+      "type": "doujin",
+      "days": [
+        1,
+        2,
+        3
+      ],
+      "space": "BOOTH / C109",
+      "hall": "BOOTH",
+      "category": "插畫・寫真",
+      "image": "https://booth.pximg.net/2d7f959b-c76b-41fc-8cdd-6d1c8139e95e/i/9373277/8efa1255-b0e1-4708-a682-db777c3f25a7_base_resized.jpg",
+      "gallery": [
+        {
+          "url": "https://booth.pximg.net/2d7f959b-c76b-41fc-8cdd-6d1c8139e95e/i/9373277/8efa1255-b0e1-4708-a682-db777c3f25a7_base_resized.jpg",
+          "source": "BOOTH",
+          "label": "亜電 アクリルフィギュア とあか/こばこ"
+        }
+      ],
+      "payment": "BOOTH 線上販售／C109 頒布物",
+      "perk": "",
+      "sourceUrl": "https://denkiyohou.booth.pm/",
+      "sourceLabel": "BOOTH C109",
+      "xHandle": "",
+      "items": [
+        {
+          "id": "b-9373277",
+          "name": "亜電 アクリルフィギュア とあか/こばこ（立牌）",
+          "price": 1900,
+          "tag": "BOOTH"
+        }
+      ]
+    },
+    {
+      "id": "booth-kakage",
+      "name": "-かかげ- Art Shop",
+      "author": "@kakage",
+      "type": "doujin",
+      "days": [
+        1,
+        2,
+        3
+      ],
+      "space": "BOOTH / C109",
+      "hall": "BOOTH",
+      "category": "插畫・寫真",
+      "image": "https://booth.pximg.net/5d0aa04d-58b2-4c4c-82c0-e367efe30c23/i/9554134/c47330cf-adbd-4eae-865d-ca9164db7651_base_resized.jpg",
+      "gallery": [
+        {
+          "url": "https://booth.pximg.net/5d0aa04d-58b2-4c4c-82c0-e367efe30c23/i/9554134/c47330cf-adbd-4eae-865d-ca9164db7651_base_resized.jpg",
+          "source": "BOOTH",
+          "label": "C109_アソビ★まわり隊_アクスタフルセット"
+        },
+        {
+          "url": "https://booth.pximg.net/5d0aa04d-58b2-4c4c-82c0-e367efe30c23/i/9554125/2c38d1e8-6321-4808-94d6-bb962934a2cc_base_resized.jpg",
+          "source": "BOOTH",
+          "label": "C109_アクリルスタンド_熱千めら"
+        },
+        {
+          "url": "https://booth.pximg.net/5d0aa04d-58b2-4c4c-82c0-e367efe30c23/i/9554112/8828c065-3a00-480c-b417-54d4f9cb7a9a_base_resized.jpg",
+          "source": "BOOTH",
+          "label": "C109_アクリルスタンド_鈴鳴つづり"
+        },
+        {
+          "url": "https://booth.pximg.net/5d0aa04d-58b2-4c4c-82c0-e367efe30c23/i/9554074/16df1eb4-59a9-4dee-b3d5-e9a86b8b9f68_base_resized.jpg",
+          "source": "BOOTH",
+          "label": "C109_アクリルスタンド_百灯キョーコ"
+        },
+        {
+          "url": "https://booth.pximg.net/5d0aa04d-58b2-4c4c-82c0-e367efe30c23/i/9554116/8c13a594-4421-46e2-ba2d-726b72de783d_base_resized.jpg",
+          "source": "BOOTH",
+          "label": "C109_アクリルスタンド_宙科そぴあ"
+        }
+      ],
+      "payment": "BOOTH 線上販售／C109 頒布物",
+      "perk": "",
+      "sourceUrl": "https://kakage.booth.pm/",
+      "sourceLabel": "BOOTH C109",
+      "xHandle": "",
+      "items": [
+        {
+          "id": "b-9554134",
+          "name": "C109_アソビ★まわり隊_アクスタフルセット（立牌）",
+          "price": 15000,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-9554125",
+          "name": "C109_アクリルスタンド_熱千めら（立牌）",
+          "price": 4000,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-9554112",
+          "name": "C109_アクリルスタンド_鈴鳴つづり（立牌）",
+          "price": 4000,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-9554074",
+          "name": "C109_アクリルスタンド_百灯キョーコ（立牌）",
+          "price": 4000,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-9554116",
+          "name": "C109_アクリルスタンド_宙科そぴあ（立牌）",
+          "price": 4000,
+          "tag": "BOOTH"
+        }
+      ]
+    },
+    {
+      "id": "booth-sirama-46",
+      "name": "縞々のラマ",
+      "author": "@sirama-46",
+      "type": "doujin",
+      "days": [
+        1,
+        2,
+        3
+      ],
+      "space": "BOOTH / C109",
+      "hall": "BOOTH",
+      "category": "插畫・寫真",
+      "image": "https://booth.pximg.net/537f0150-14ca-45d6-ab1b-5086d5c381ad/i/9551228/f416b861-dd74-4cfb-b77b-ab9b918edf75_base_resized.jpg",
+      "gallery": [
+        {
+          "url": "https://booth.pximg.net/537f0150-14ca-45d6-ab1b-5086d5c381ad/i/9551228/f416b861-dd74-4cfb-b77b-ab9b918edf75_base_resized.jpg",
+          "source": "BOOTH",
+          "label": "【予約】ヘルタ/くるくるアクリルスタンド【C..."
+        }
+      ],
+      "payment": "BOOTH 線上販售／C109 頒布物",
+      "perk": "",
+      "sourceUrl": "https://sirama-46.booth.pm/",
+      "sourceLabel": "BOOTH C109",
+      "xHandle": "",
+      "items": [
+        {
+          "id": "b-9551228",
+          "name": "【予約】ヘルタ/くるくるアクリルスタンド【C...（立牌）",
+          "price": 2200,
+          "tag": "BOOTH"
+        }
+      ]
+    },
+    {
+      "id": "booth-sunasand",
+      "name": "サバクノキチ",
+      "author": "@sunasand",
+      "type": "doujin",
+      "days": [
+        1,
+        2,
+        3
+      ],
+      "space": "BOOTH / C109",
+      "hall": "BOOTH",
+      "category": "漫畫・小說",
+      "image": "https://booth.pximg.net/1300f180-4b58-474e-8734-c465d3cc6972/i/9555290/76caae5d-b84e-4b9b-addb-6f4acd370373_base_resized.jpg",
+      "gallery": [
+        {
+          "url": "https://booth.pximg.net/1300f180-4b58-474e-8734-c465d3cc6972/i/9555290/76caae5d-b84e-4b9b-addb-6f4acd370373_base_resized.jpg",
+          "source": "BOOTH",
+          "label": "【紙版】君は無邪気な夜の女王"
+        }
+      ],
+      "payment": "BOOTH 線上販售／C109 頒布物",
+      "perk": "",
+      "sourceUrl": "https://sunasand.booth.pm/",
+      "sourceLabel": "BOOTH C109",
+      "xHandle": "",
+      "items": [
+        {
+          "id": "b-9555290",
+          "name": "【紙版】君は無邪気な夜の女王",
+          "price": 580,
+          "tag": "BOOTH"
+        }
+      ]
+    },
+    {
+      "id": "booth-madpla",
+      "name": "madpla",
+      "author": "@madpla",
+      "type": "doujin",
+      "days": [
+        1,
+        2,
+        3
+      ],
+      "space": "BOOTH / C109",
+      "hall": "BOOTH",
+      "category": "漫畫・小說",
+      "image": "https://booth.pximg.net/db76da46-4a76-44c3-9538-55517205998a/i/9552104/d9715275-e9c9-45fd-a537-3557741620c1_base_resized.jpg",
+      "gallery": [
+        {
+          "url": "https://booth.pximg.net/db76da46-4a76-44c3-9538-55517205998a/i/9552104/d9715275-e9c9-45fd-a537-3557741620c1_base_resized.jpg",
+          "source": "BOOTH",
+          "label": "おりたたみとごはんMATOME"
+        }
+      ],
+      "payment": "BOOTH 線上販售／C109 頒布物",
+      "perk": "",
+      "sourceUrl": "https://madpla.booth.pm/",
+      "sourceLabel": "BOOTH C109",
+      "xHandle": "",
+      "items": [
+        {
+          "id": "b-9552104",
+          "name": "おりたたみとごはんMATOME",
+          "price": 850,
+          "tag": "BOOTH"
+        }
+      ]
+    },
+    {
+      "id": "booth-nolc",
+      "name": "のる",
+      "author": "@nolc",
+      "type": "doujin",
+      "days": [
+        1,
+        2,
+        3
+      ],
+      "space": "BOOTH / C109",
+      "hall": "BOOTH",
+      "category": "VTuber・實況",
+      "image": "https://booth.pximg.net/7f0f3614-169e-472b-bfc8-d371c1a22ded/i/9529803/3cd29a59-d42b-403c-9bfc-eabc90b27d77_base_resized.jpg",
+      "gallery": [
+        {
+          "url": "https://booth.pximg.net/7f0f3614-169e-472b-bfc8-d371c1a22ded/i/9529803/3cd29a59-d42b-403c-9bfc-eabc90b27d77_base_resized.jpg",
+          "source": "BOOTH",
+          "label": "星街すいせい 『Interlude』新刊セッ..."
+        },
+        {
+          "url": "https://booth.pximg.net/7f0f3614-169e-472b-bfc8-d371c1a22ded/i/9529708/bb13d5ef-8505-4f5a-96fa-ca4ef0c312bb_base_resized.jpg",
+          "source": "BOOTH",
+          "label": "【星街すいせい】ゴールドフレームアクリルスタ..."
+        },
+        {
+          "url": "https://booth.pximg.net/7f0f3614-169e-472b-bfc8-d371c1a22ded/i/9529762/ce2eedb4-5566-4d6c-8966-2c089ab2d8f1_base_resized.jpg",
+          "source": "BOOTH",
+          "label": "星街すいせい イラスト集『Interlude..."
+        }
+      ],
+      "payment": "BOOTH 線上販售／C109 頒布物",
+      "perk": "",
+      "sourceUrl": "https://nolc.booth.pm/",
+      "sourceLabel": "BOOTH C109",
+      "xHandle": "",
+      "items": [
+        {
+          "id": "b-9529803",
+          "name": "星街すいせい 『Interlude』新刊セッ...（新刊）",
+          "price": 3300,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-9529708",
+          "name": "【星街すいせい】ゴールドフレームアクリルスタ...",
+          "price": 2200,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-9529762",
+          "name": "星街すいせい イラスト集『Interlude...（畫集）",
+          "price": 1200,
+          "tag": "BOOTH"
+        }
+      ]
+    },
+    {
+      "id": "booth-spacelectro",
+      "name": "SPACELECTRO",
+      "author": "@spacelectro",
+      "type": "doujin",
+      "days": [
+        1,
+        2,
+        3
+      ],
+      "space": "BOOTH / C109",
+      "hall": "BOOTH",
+      "category": "偶像・音樂",
+      "image": "https://booth.pximg.net/c770aeba-580a-4c68-95ef-66d114289b05/i/9552726/ca6397c2-0b1c-4f6b-99a0-4bb62082a5a4_base_resized.jpg",
+      "gallery": [
+        {
+          "url": "https://booth.pximg.net/c770aeba-580a-4c68-95ef-66d114289b05/i/9552726/ca6397c2-0b1c-4f6b-99a0-4bb62082a5a4_base_resized.jpg",
+          "source": "BOOTH",
+          "label": "TOHO HYPERCLASH"
+        }
+      ],
+      "payment": "BOOTH 線上販售／C109 頒布物",
+      "perk": "",
+      "sourceUrl": "https://spacelectro.booth.pm/",
+      "sourceLabel": "BOOTH C109",
+      "xHandle": "",
+      "items": [
+        {
+          "id": "b-9552726",
+          "name": "TOHO HYPERCLASH",
+          "price": 1500,
+          "tag": "BOOTH"
+        }
+      ]
+    },
+    {
+      "id": "booth-souruiangya",
+      "name": "藻類行脚",
+      "author": "@souruiangya",
+      "type": "doujin",
+      "days": [
+        1,
+        2,
+        3
+      ],
+      "space": "BOOTH / C109",
+      "hall": "BOOTH",
+      "category": "插畫・寫真",
+      "image": "https://booth.pximg.net/f1bb5e4b-5f8c-4031-935a-b8a2165f6a17/i/9553918/b4dddf26-84f6-40c7-9dfb-069a3affe007_base_resized.jpg",
+      "gallery": [
+        {
+          "url": "https://booth.pximg.net/f1bb5e4b-5f8c-4031-935a-b8a2165f6a17/i/9553918/b4dddf26-84f6-40c7-9dfb-069a3affe007_base_resized.jpg",
+          "source": "BOOTH",
+          "label": "【C109新刊】珍飲料のんでみた【飲料レビュー本】"
+        }
+      ],
+      "payment": "BOOTH 線上販售／C109 頒布物",
+      "perk": "",
+      "sourceUrl": "https://souruiangya.booth.pm/",
+      "sourceLabel": "BOOTH C109",
+      "xHandle": "",
+      "items": [
+        {
+          "id": "b-9553918",
+          "name": "【C109新刊】珍飲料のんでみた【飲料レビュー本】（新刊）",
+          "price": 2000,
+          "tag": "BOOTH"
+        }
+      ]
+    },
+    {
+      "id": "booth-neruzou",
+      "name": "スタジオシープ",
+      "author": "@neruzou",
+      "type": "doujin",
+      "days": [
+        1,
+        2,
+        3
+      ],
+      "space": "BOOTH / C109",
+      "hall": "BOOTH",
+      "category": "漫畫・小說",
+      "image": "https://booth.pximg.net/f38468a7-2873-4574-bd19-0276d317b378/i/9552198/3bd6ac13-29b3-4b1d-a725-57126cd44a87_base_resized.jpg",
+      "gallery": [
+        {
+          "url": "https://booth.pximg.net/f38468a7-2873-4574-bd19-0276d317b378/i/9552198/3bd6ac13-29b3-4b1d-a725-57126cd44a87_base_resized.jpg",
+          "source": "BOOTH",
+          "label": "ひとくらげ（下）"
+        }
+      ],
+      "payment": "BOOTH 線上販售／C109 頒布物",
+      "perk": "",
+      "sourceUrl": "https://neruzou.booth.pm/",
+      "sourceLabel": "BOOTH C109",
+      "xHandle": "",
+      "items": [
+        {
+          "id": "b-9552198",
+          "name": "ひとくらげ（下）",
+          "price": 500,
+          "tag": "BOOTH"
+        }
+      ]
+    },
+    {
+      "id": "booth-sukumidu",
+      "name": "sukumidu / zumix",
+      "author": "@sukumidu",
+      "type": "doujin",
+      "days": [
+        1,
+        2,
+        3
+      ],
+      "space": "BOOTH / C109",
+      "hall": "BOOTH",
+      "category": "插畫・寫真",
+      "image": "https://booth.pximg.net/97315d12-28f5-4b02-925f-c338297c1b17/i/9555619/648b8a24-70a5-4f12-a5cf-319fa20ac5c1_base_resized.jpg",
+      "gallery": [
+        {
+          "url": "https://booth.pximg.net/97315d12-28f5-4b02-925f-c338297c1b17/i/9555619/648b8a24-70a5-4f12-a5cf-319fa20ac5c1_base_resized.jpg",
+          "source": "BOOTH",
+          "label": "天竜川ナコン発言集「現実語録」"
+        }
+      ],
+      "payment": "BOOTH 線上販售／C109 頒布物",
+      "perk": "",
+      "sourceUrl": "https://sukumidu.booth.pm/",
+      "sourceLabel": "BOOTH C109",
+      "xHandle": "",
+      "items": [
+        {
+          "id": "b-9555619",
+          "name": "天竜川ナコン発言集「現実語録」",
+          "price": 1000,
+          "tag": "BOOTH"
+        }
+      ]
+    },
+    {
+      "id": "booth-eject",
+      "name": "こくだランド（Ejectコマンドユーザー会）",
+      "author": "@eject",
+      "type": "doujin",
+      "days": [
+        1,
+        2,
+        3
+      ],
+      "space": "BOOTH / C109",
+      "hall": "BOOTH",
+      "category": "評論・資訊",
+      "image": "https://booth.pximg.net/d314e720-5e6b-45b0-b870-fc6346f57cf0/i/9553762/cc9750b4-1743-4e52-85d7-0f999c9a34bf_base_resized.jpg",
+      "gallery": [
+        {
+          "url": "https://booth.pximg.net/d314e720-5e6b-45b0-b870-fc6346f57cf0/i/9553762/cc9750b4-1743-4e52-85d7-0f999c9a34bf_base_resized.jpg",
+          "source": "BOOTH",
+          "label": "徹底解説！あっきぃの自作IoT（笑）ハウス"
+        },
+        {
+          "url": "https://booth.pximg.net/d314e720-5e6b-45b0-b870-fc6346f57cf0/i/9553753/65604519-5cc9-49ea-b34a-4f555403192a_base_resized.jpg",
+          "source": "BOOTH",
+          "label": "あっきぃのラズピッピいじり2026.12"
+        }
+      ],
+      "payment": "BOOTH 線上販售／C109 頒布物",
+      "perk": "",
+      "sourceUrl": "https://eject.booth.pm/",
+      "sourceLabel": "BOOTH C109",
+      "xHandle": "",
+      "items": [
+        {
+          "id": "b-9553762",
+          "name": "徹底解説！あっきぃの自作IoT（笑）ハウス（評論／資訊本）",
+          "price": 500,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-9553753",
+          "name": "あっきぃのラズピッピいじり2026.12",
+          "price": 400,
+          "tag": "BOOTH"
+        }
+      ]
+    },
+    {
+      "id": "booth-youcapriccio",
+      "name": "裕／東のペンギン",
+      "author": "@youcapriccio",
+      "type": "doujin",
+      "days": [
+        1,
+        2,
+        3
+      ],
+      "space": "BOOTH / C109",
+      "hall": "BOOTH",
+      "category": "插畫・寫真",
+      "image": "https://booth.pximg.net/31467d0d-eb59-4728-aa34-4c7b50942882/i/9404756/4a193fd5-cdbc-426f-ba31-6264241c49aa_base_resized.jpg",
+      "gallery": [
+        {
+          "url": "https://booth.pximg.net/31467d0d-eb59-4728-aa34-4c7b50942882/i/9404756/4a193fd5-cdbc-426f-ba31-6264241c49aa_base_resized.jpg",
+          "source": "BOOTH",
+          "label": "【※2026.12.30 19:00～販売開..."
+        }
+      ],
+      "payment": "BOOTH 線上販售／C109 頒布物",
+      "perk": "",
+      "sourceUrl": "https://youcapriccio.booth.pm/",
+      "sourceLabel": "BOOTH C109",
+      "xHandle": "",
+      "items": [
+        {
+          "id": "b-9404756",
+          "name": "【※2026.12.30 19:00～販売開...",
+          "price": 3300,
+          "tag": "BOOTH"
+        }
+      ]
+    },
+    {
+      "id": "booth-dominomino",
+      "name": "どみのショップ",
+      "author": "@dominomino",
+      "type": "doujin",
+      "days": [
+        1,
+        2,
+        3
+      ],
+      "space": "BOOTH / C109",
+      "hall": "BOOTH",
+      "category": "插畫・寫真",
+      "image": "https://booth.pximg.net/ba81ba22-46b1-493c-b458-109fb83c7f02/i/9552600/aa1a222d-037c-4f96-a7b2-17cc047c1f95_base_resized.jpg",
+      "gallery": [
+        {
+          "url": "https://booth.pximg.net/ba81ba22-46b1-493c-b458-109fb83c7f02/i/9552600/aa1a222d-037c-4f96-a7b2-17cc047c1f95_base_resized.jpg",
+          "source": "BOOTH",
+          "label": "C109新刊セット"
+        },
+        {
+          "url": "https://booth.pximg.net/ba81ba22-46b1-493c-b458-109fb83c7f02/i/9552670/b719349d-d1e6-4fff-97e8-13f7e02b1e9a_base_resized.jpg",
+          "source": "BOOTH",
+          "label": "C109 天音かなた　アクリルスタンド"
+        }
+      ],
+      "payment": "BOOTH 線上販售／C109 頒布物",
+      "perk": "",
+      "sourceUrl": "https://dominomino.booth.pm/",
+      "sourceLabel": "BOOTH C109",
+      "xHandle": "",
+      "items": [
+        {
+          "id": "b-9552600",
+          "name": "C109新刊セット（套組）",
+          "price": 3000,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-9552670",
+          "name": "C109 天音かなた　アクリルスタンド（立牌）",
+          "price": 1500,
+          "tag": "BOOTH"
+        }
+      ]
+    },
+    {
+      "id": "booth-sumiresou",
+      "name": "すみれ荘",
+      "author": "@sumiresou",
+      "type": "doujin",
+      "days": [
+        1,
+        2,
+        3
+      ],
+      "space": "BOOTH / C109",
+      "hall": "BOOTH",
+      "category": "插畫・寫真",
+      "image": "https://booth.pximg.net/448e73f9-62c4-4a4a-88a0-41ac58b6bffc/i/9553770/593ac9d0-af44-4258-8f30-100c1330895e_base_resized.jpg",
+      "gallery": [
+        {
+          "url": "https://booth.pximg.net/448e73f9-62c4-4a4a-88a0-41ac58b6bffc/i/9553770/593ac9d0-af44-4258-8f30-100c1330895e_base_resized.jpg",
+          "source": "BOOTH",
+          "label": "【C109】AZKiアクリルフォトパネル（非公式）"
+        },
+        {
+          "url": "https://booth.pximg.net/448e73f9-62c4-4a4a-88a0-41ac58b6bffc/i/9553631/44da15bc-a6d3-4a8b-a631-cb7580b11f8e_base_resized.jpg",
+          "source": "BOOTH",
+          "label": "【C109】紫咲シオン アクリルフォトパネル..."
+        },
+        {
+          "url": "https://booth.pximg.net/448e73f9-62c4-4a4a-88a0-41ac58b6bffc/i/9553734/56a60a40-5450-490f-a4f1-2ace7fc98d59_base_resized.jpg",
+          "source": "BOOTH",
+          "label": "【C109】湊あくあアクリルフォトパネル（非公式）"
+        },
+        {
+          "url": "https://booth.pximg.net/448e73f9-62c4-4a4a-88a0-41ac58b6bffc/i/9553812/1b2085ee-dc46-4417-a324-e9f5d8183220_base_resized.jpg",
+          "source": "BOOTH",
+          "label": "【C109】湊あくあプレイマット（非公式）"
+        },
+        {
+          "url": "https://booth.pximg.net/448e73f9-62c4-4a4a-88a0-41ac58b6bffc/i/9553792/06a0eb84-22aa-433d-9b15-2c8cdce98fc9_base_resized.jpg",
+          "source": "BOOTH",
+          "label": "【C109】音乃瀬奏アクリルフォトパネル（非公式）"
+        },
+        {
+          "url": "https://booth.pximg.net/448e73f9-62c4-4a4a-88a0-41ac58b6bffc/i/9552886/9b1039cf-1aa2-4915-a5a1-984785905f92_base_resized.jpg",
+          "source": "BOOTH",
+          "label": "【C109】One Day（新刊単品）"
+        },
+        {
+          "url": "https://booth.pximg.net/448e73f9-62c4-4a4a-88a0-41ac58b6bffc/i/9553580/c8db127d-9946-4818-99fc-add6ab6983f5_base_resized.jpg",
+          "source": "BOOTH",
+          "label": "【C109】新刊セット（非公式）"
+        }
+      ],
+      "payment": "BOOTH 線上販售／C109 頒布物",
+      "perk": "",
+      "sourceUrl": "https://sumiresou.booth.pm/",
+      "sourceLabel": "BOOTH C109",
+      "xHandle": "",
+      "items": [
+        {
+          "id": "b-9553770",
+          "name": "【C109】AZKiアクリルフォトパネル（非公式）",
+          "price": 2300,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-9553631",
+          "name": "【C109】紫咲シオン アクリルフォトパネル...",
+          "price": 2300,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-9553734",
+          "name": "【C109】湊あくあアクリルフォトパネル（非公式）",
+          "price": 2300,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-9553812",
+          "name": "【C109】湊あくあプレイマット（非公式）",
+          "price": 3300,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-9553792",
+          "name": "【C109】音乃瀬奏アクリルフォトパネル（非公式）",
+          "price": 2300,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-9552886",
+          "name": "【C109】One Day（新刊単品）",
+          "price": 1200,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-9553580",
+          "name": "【C109】新刊セット（非公式）",
+          "price": 3300,
+          "tag": "BOOTH"
+        }
+      ]
+    },
+    {
+      "id": "booth-sanshokudango-jp",
+      "name": "日本三色団子協会",
+      "author": "@sanshokudango-jp",
+      "type": "doujin",
+      "days": [
+        1,
+        2,
+        3
+      ],
+      "space": "BOOTH / C109",
+      "hall": "BOOTH",
+      "category": "插畫・寫真",
+      "image": "https://booth.pximg.net/707b2a44-013d-4e14-8dad-3bd4b531bb34/i/9443739/8b9ef67b-8100-4b41-b320-a019f91d0ed1_base_resized.jpg",
+      "gallery": [
+        {
+          "url": "https://booth.pximg.net/707b2a44-013d-4e14-8dad-3bd4b531bb34/i/9443739/8b9ef67b-8100-4b41-b320-a019f91d0ed1_base_resized.jpg",
+          "source": "BOOTH",
+          "label": "【C109】三色だんごライフ第1号（電子書籍版）"
+        },
+        {
+          "url": "https://booth.pximg.net/707b2a44-013d-4e14-8dad-3bd4b531bb34/i/9333785/81099017-d405-4a31-8bcc-893db61c723a_base_resized.jpg",
+          "source": "BOOTH",
+          "label": "【C109】新刊セット 日本三色団子協会"
+        }
+      ],
+      "payment": "BOOTH 線上販售／C109 頒布物",
+      "perk": "",
+      "sourceUrl": "https://sanshokudango-jp.booth.pm/",
+      "sourceLabel": "BOOTH C109",
+      "xHandle": "",
+      "items": [
+        {
+          "id": "b-9443739",
+          "name": "【C109】三色だんごライフ第1号（電子書籍版）",
+          "price": 1500,
+          "tag": "BOOTH"
+        },
+        {
+          "id": "b-9333785",
+          "name": "【C109】新刊セット 日本三色団子協会（套組）",
+          "price": 4500,
+          "tag": "BOOTH"
+        }
+      ]
+    },
+    {
+      "id": "booth-yokohamaken",
+      "name": "横浜犬",
+      "author": "@yokohamaken",
+      "type": "doujin",
+      "days": [
+        1,
+        2,
+        3
+      ],
+      "space": "BOOTH / C109",
+      "hall": "BOOTH",
+      "category": "插畫・寫真",
+      "image": "https://booth.pximg.net/c41d23c5-fc56-461c-b3ee-ebd565fb38d8/i/9363371/ad6d7db2-e587-4677-a0b5-f554ed60abb0_base_resized.jpg",
+      "gallery": [
+        {
+          "url": "https://booth.pximg.net/c41d23c5-fc56-461c-b3ee-ebd565fb38d8/i/9363371/ad6d7db2-e587-4677-a0b5-f554ed60abb0_base_resized.jpg",
+          "source": "BOOTH",
+          "label": "SUNLIT STAR"
+        }
+      ],
+      "payment": "BOOTH 線上販售／C109 頒布物",
+      "perk": "",
+      "sourceUrl": "https://yokohamaken.booth.pm/",
+      "sourceLabel": "BOOTH C109",
+      "xHandle": "",
+      "items": [
+        {
+          "id": "b-9363371",
+          "name": "SUNLIT STAR",
+          "price": 1000,
+          "tag": "BOOTH"
+        }
+      ]
+    },
+    {
+      "id": "booth-kukosui",
+      "name": "スイ曜日",
+      "author": "@kukosui",
+      "type": "doujin",
+      "days": [
+        1,
+        2,
+        3
+      ],
+      "space": "BOOTH / C109",
+      "hall": "BOOTH",
+      "category": "遊戲・RPG",
+      "image": "https://booth.pximg.net/f4e5c3f4-f8a8-4ce5-9de8-c7e7d20f7634/i/9394716/53e8cdbf-b144-4df4-b9b3-1df83de1291c_base_resized.jpg",
+      "gallery": [
+        {
+          "url": "https://booth.pximg.net/f4e5c3f4-f8a8-4ce5-9de8-c7e7d20f7634/i/9394716/53e8cdbf-b144-4df4-b9b3-1df83de1291c_base_resized.jpg",
+          "source": "BOOTH",
+          "label": "【CoC（6版/7版）】『あいのいぬ』SPL..."
+        }
+      ],
+      "payment": "BOOTH 線上販售／C109 頒布物",
+      "perk": "",
+      "sourceUrl": "https://kukosui.booth.pm/",
+      "sourceLabel": "BOOTH C109",
+      "xHandle": "",
+      "items": [
+        {
+          "id": "b-9394716",
+          "name": "【CoC（6版/7版）】『あいのいぬ』SPL...",
+          "price": 0,
+          "tag": "BOOTH"
+        }
+      ]
+    },
+    {
+      "id": "booth-azumix",
+      "name": "アズみっくす＠ミーちゃんの人",
+      "author": "@azumix",
+      "type": "doujin",
+      "days": [
+        1,
+        2,
+        3
+      ],
+      "space": "BOOTH / C109",
+      "hall": "BOOTH",
+      "category": "漫畫・小說",
+      "image": "https://booth.pximg.net/ddaf1b11-9271-4a69-8ab5-63fd63e62d22/i/9549705/d0efb642-e70e-4584-abf0-9b06c71a124b_base_resized.jpg",
+      "gallery": [
+        {
+          "url": "https://booth.pximg.net/ddaf1b11-9271-4a69-8ab5-63fd63e62d22/i/9549705/d0efb642-e70e-4584-abf0-9b06c71a124b_base_resized.jpg",
+          "source": "BOOTH",
+          "label": "【電子版】へんじがない。ただのクソガキのようだ。"
+        }
+      ],
+      "payment": "BOOTH 線上販售／C109 頒布物",
+      "perk": "",
+      "sourceUrl": "https://azumix.booth.pm/",
+      "sourceLabel": "BOOTH C109",
+      "xHandle": "",
+      "items": [
+        {
+          "id": "b-9549705",
+          "name": "【電子版】へんじがない。ただのクソガキのようだ。",
+          "price": 500,
+          "tag": "BOOTH"
+        }
+      ]
+    },
+    {
+      "id": "booth-gccc",
+      "name": "GCCC Games",
+      "author": "@gccc",
+      "type": "doujin",
+      "days": [
+        1,
+        2,
+        3
+      ],
+      "space": "BOOTH / C109",
+      "hall": "BOOTH",
+      "category": "插畫・寫真",
+      "image": "https://booth.pximg.net/4aff1c17-b83f-46e2-acec-ad4dbe4cee39/i/9451503/0cc76e7e-f06f-4777-b7d6-cd9c0b30d60c_base_resized.jpg",
+      "gallery": [
+        {
+          "url": "https://booth.pximg.net/4aff1c17-b83f-46e2-acec-ad4dbe4cee39/i/9451503/0cc76e7e-f06f-4777-b7d6-cd9c0b30d60c_base_resized.jpg",
+          "source": "BOOTH",
+          "label": "GCCCGameCollection2026..."
+        }
+      ],
+      "payment": "BOOTH 線上販售／C109 頒布物",
+      "perk": "",
+      "sourceUrl": "https://gccc.booth.pm/",
+      "sourceLabel": "BOOTH C109",
+      "xHandle": "",
+      "items": [
+        {
+          "id": "b-9451503",
+          "name": "GCCCGameCollection2026...",
+          "price": 400,
+          "tag": "BOOTH"
+        }
+      ]
+    },
+    {
+      "id": "booth-callingonalfreat",
+      "name": "アルフリート参上！",
+      "author": "@callingonalfreat",
+      "type": "doujin",
+      "days": [
+        1,
+        2,
+        3
+      ],
+      "space": "BOOTH / C109",
+      "hall": "BOOTH",
+      "category": "遊戲・RPG",
+      "image": "https://booth.pximg.net/6691c41a-4831-44b5-a647-3680d54982dd/i/9554940/59713305-04d9-4dc4-94b9-d1ec9d30fcf2_base_resized.jpg",
+      "gallery": [
+        {
+          "url": "https://booth.pximg.net/6691c41a-4831-44b5-a647-3680d54982dd/i/9554940/59713305-04d9-4dc4-94b9-d1ec9d30fcf2_base_resized.jpg",
+          "source": "BOOTH",
+          "label": "東方彗星記　ユドナリウムデータ"
+        }
+      ],
+      "payment": "BOOTH 線上販售／C109 頒布物",
+      "perk": "",
+      "sourceUrl": "https://callingonalfreat.booth.pm/",
+      "sourceLabel": "BOOTH C109",
+      "xHandle": "",
+      "items": [
+        {
+          "id": "b-9554940",
+          "name": "東方彗星記　ユドナリウムデータ",
+          "price": 0,
+          "tag": "BOOTH"
+        }
+      ]
+    },
+    {
+      "id": "booth-monokuro-trpg",
+      "name": "monokuro-trpg",
+      "author": "@monokuro-trpg",
+      "type": "doujin",
+      "days": [
+        1,
+        2,
+        3
+      ],
+      "space": "BOOTH / C109",
+      "hall": "BOOTH",
+      "category": "遊戲・RPG",
+      "image": "https://booth.pximg.net/fb1e681a-2b1e-4c24-885c-3e8dc2b02fcf/i/9554702/06bab39d-0b3a-4eac-9023-87ecd71de91f_base_resized.jpg",
+      "gallery": [
+        {
+          "url": "https://booth.pximg.net/fb1e681a-2b1e-4c24-885c-3e8dc2b02fcf/i/9554702/06bab39d-0b3a-4eac-9023-87ecd71de91f_base_resized.jpg",
+          "source": "BOOTH",
+          "label": "「COLORS」セッション進行用データ集（C..."
+        }
+      ],
+      "payment": "BOOTH 線上販售／C109 頒布物",
+      "perk": "",
+      "sourceUrl": "https://monokuro-trpg.booth.pm/",
+      "sourceLabel": "BOOTH C109",
+      "xHandle": "",
+      "items": [
+        {
+          "id": "b-9554702",
+          "name": "「COLORS」セッション進行用データ集（C...",
+          "price": 0,
+          "tag": "BOOTH"
+        }
+      ]
+    },
+    {
+      "id": "booth-chocoroberry",
+      "name": "ちょころベリー",
+      "author": "@chocoroberry",
+      "type": "doujin",
+      "days": [
+        1,
+        2,
+        3
+      ],
+      "space": "BOOTH / C109",
+      "hall": "BOOTH",
+      "category": "評論・資訊",
+      "image": null,
+      "gallery": [],
+      "payment": "BOOTH 線上販售／C109 頒布物",
+      "perk": "",
+      "sourceUrl": "https://chocoroberry.booth.pm/",
+      "sourceLabel": "BOOTH C109",
+      "xHandle": "",
+      "items": [
+        {
+          "id": "b-9554794",
+          "name": "C109頒布論文）TYPE-MOON作品にお...",
+          "price": 200,
+          "tag": "BOOTH"
+        }
+      ]
+    },
+    {
+      "id": "booth-kalsg0321",
+      "name": "KALSG/おいこす卓",
+      "author": "@kalsg0321",
+      "type": "doujin",
+      "days": [
+        1,
+        2,
+        3
+      ],
+      "space": "BOOTH / C109",
+      "hall": "BOOTH",
+      "category": "遊戲・RPG",
+      "image": "https://booth.pximg.net/b6ad58f6-652b-4c91-a2bf-24a1b0d2bdce/i/9529084/e3d3d05b-5b85-43ed-b2ce-3c45af271100_base_resized.jpg",
+      "gallery": [
+        {
+          "url": "https://booth.pximg.net/b6ad58f6-652b-4c91-a2bf-24a1b0d2bdce/i/9529084/e3d3d05b-5b85-43ed-b2ce-3c45af271100_base_resized.jpg",
+          "source": "BOOTH",
+          "label": "愛は沈み、哀は消え　セッション素材"
+        }
+      ],
+      "payment": "BOOTH 線上販售／C109 頒布物",
+      "perk": "",
+      "sourceUrl": "https://kalsg0321.booth.pm/",
+      "sourceLabel": "BOOTH C109",
+      "xHandle": "",
+      "items": [
+        {
+          "id": "b-9529084",
+          "name": "愛は沈み、哀は消え　セッション素材",
+          "price": 0,
+          "tag": "BOOTH"
+        }
+      ]
+    },
+    {
+      "id": "booth-gyuten",
+      "name": "ぎゅ店",
+      "author": "@gyuten",
+      "type": "doujin",
+      "days": [
+        1,
+        2,
+        3
+      ],
+      "space": "BOOTH / C109",
+      "hall": "BOOTH",
+      "category": "插畫・寫真",
+      "image": "https://booth.pximg.net/f1b4a8c6-2878-4ae3-936a-10cbb4360767/i/9554949/a3253f6b-1d22-4d56-ae51-caa09ce664e3_base_resized.jpg",
+      "gallery": [
+        {
+          "url": "https://booth.pximg.net/f1b4a8c6-2878-4ae3-936a-10cbb4360767/i/9554949/a3253f6b-1d22-4d56-ae51-caa09ce664e3_base_resized.jpg",
+          "source": "BOOTH",
+          "label": "【C109】乖轟グッズセット【ぎゅ店】"
+        }
+      ],
+      "payment": "BOOTH 線上販售／C109 頒布物",
+      "perk": "",
+      "sourceUrl": "https://gyuten.booth.pm/",
+      "sourceLabel": "BOOTH C109",
+      "xHandle": "",
+      "items": [
+        {
+          "id": "b-9554949",
+          "name": "【C109】乖轟グッズセット【ぎゅ店】（套組）",
+          "price": 2000,
+          "tag": "BOOTH"
+        }
+      ]
+    },
+    {
+      "id": "booth-miya122303",
+      "name": "小宮みや",
+      "author": "@miya122303",
+      "type": "doujin",
+      "days": [
+        1,
+        2,
+        3
+      ],
+      "space": "BOOTH / C109",
+      "hall": "BOOTH",
+      "category": "插畫・寫真",
+      "image": "https://booth.pximg.net/fb495ada-0043-4589-ad50-ed321f00b037/i/9554568/4844e61a-0b87-4f17-9f63-cc7092ec73cb_base_resized.jpg",
+      "gallery": [
+        {
+          "url": "https://booth.pximg.net/fb495ada-0043-4589-ad50-ed321f00b037/i/9554568/4844e61a-0b87-4f17-9f63-cc7092ec73cb_base_resized.jpg",
+          "source": "BOOTH",
+          "label": "【ネタバレあり】魔法少女ノ魔女裁判　創作冬服..."
+        }
+      ],
+      "payment": "BOOTH 線上販售／C109 頒布物",
+      "perk": "",
+      "sourceUrl": "https://miya122303.booth.pm/",
+      "sourceLabel": "BOOTH C109",
+      "xHandle": "",
+      "items": [
+        {
+          "id": "b-9554568",
+          "name": "【ネタバレあり】魔法少女ノ魔女裁判　創作冬服...",
+          "price": 2100,
+          "tag": "BOOTH"
+        }
+      ]
+    },
+    {
+      "id": "booth-artia-exp-div",
+      "name": "アルティア探訪局",
+      "author": "@artia-exp-div",
+      "type": "doujin",
+      "days": [
+        1,
+        2,
+        3
+      ],
+      "space": "BOOTH / C109",
+      "hall": "BOOTH",
+      "category": "遊戲・RPG",
+      "image": "https://booth.pximg.net/4474a7f1-6eab-4fde-9f24-a95742db760f/i/9451185/1ac6e111-7f8b-4608-8cba-37dcdf94c290_base_resized.jpg",
+      "gallery": [
+        {
+          "url": "https://booth.pximg.net/4474a7f1-6eab-4fde-9f24-a95742db760f/i/9451185/1ac6e111-7f8b-4608-8cba-37dcdf94c290_base_resized.jpg",
+          "source": "BOOTH",
+          "label": "幻想出版TRPG『冒険探訪録エンライト』"
+        }
+      ],
+      "payment": "BOOTH 線上販售／C109 頒布物",
+      "perk": "",
+      "sourceUrl": "https://artia-exp-div.booth.pm/",
+      "sourceLabel": "BOOTH C109",
+      "xHandle": "",
+      "items": [
+        {
+          "id": "b-9451185",
+          "name": "幻想出版TRPG『冒険探訪録エンライト』",
+          "price": 700,
           "tag": "BOOTH"
         }
       ]
